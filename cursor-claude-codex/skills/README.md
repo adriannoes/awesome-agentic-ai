@@ -58,6 +58,8 @@ Skills in this folder are designed to work for **both Cursor and Claude Code**. 
 | `humanizer` | Rewrite AI-sounding prose (Wikipedia AI-writing patterns) without changing claims | [blader/humanizer](https://github.com/blader/humanizer) (MIT) |
 | `i-have-adhd` | Output-contract skill: lead with the next action, number steps, restates state | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT) |
 | `web-design-guidelines` | Audit UI against Vercel Web Interface Guidelines (summary; fetches live rules) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (MIT) |
+| `modern-web-guidance` | Search/retrieve modern web platform guides (HTML/CSS/client JS); mandate before UI work; optional `legacy-scan` | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) (Apache-2.0) |
+| `chrome-extensions` | Manifest V3 Chrome extensions + Web Store publishing | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) (Apache-2.0) |
 | `writing-guidelines` | Review docs/prose against Vercel's Writing Guidelines (summary; fetches live rules via WebFetch) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (MIT) |
 | `plain-writing` | Write and revise prose in plain language (simple words, no filler/jargon/dashes); optional HTML diff of edits | [shreyashankar/plain-writing-skill](https://github.com/shreyashankar/plain-writing-skill) |
 | `update-changelog` | Update CHANGELOG.md with notable changes since last release | [mitsuhiko/agent-stuff](https://github.com/mitsuhiko/agent-stuff) (Apache-2.0) |
@@ -123,7 +125,7 @@ Subfolders that group multiple related skills from a single upstream source. Eac
 | [humanizer/](./humanizer/) | 1 | [blader/humanizer](https://github.com/blader/humanizer) (MIT, ~38k ★) | AI-tell prose rewrite (Wikipedia patterns). Complements [plain-writing/](./plain-writing/). |
 | [i-have-adhd/](./i-have-adhd/) | 1 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT, ~25k ★) | ADHD-friendly output contract (lead with the next action). |
 
-**Total:** 37 top-level skills + 371 in category folders = **408** `SKILL.md` packages. For Jeremy's other **18 categories** (devops, security, frontend/backend, ML, data, AWS/GCP, APIs, docs, enterprise), see the upstream repo.
+**Total:** 39 top-level skills + 371 in category folders = **410** `SKILL.md` packages. For Jeremy's other **18 categories** (devops, security, frontend/backend, ML, data, AWS/GCP, APIs, docs, enterprise), see the upstream repo.
 
 ## Attribution & licenses
 

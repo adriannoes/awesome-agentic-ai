@@ -8,7 +8,10 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+### Added
+
 - Link-only: **landedjobs/ai-engineer-portfolio-projects** in `nice-projects/README.md` (Study material → Learn AI agents); project count 118 → 119 in `README.md`, `AGENTS.md`, `docs/stats.md`, `docs/about.md`, `cursor-claude-codex/README.md`.
+- **Skills / Modern Web Guidance:** [cursor-claude-codex/skills/modern-web-guidance/](cursor-claude-codex/skills/modern-web-guidance/) + [chrome-extensions/](cursor-claude-codex/skills/chrome-extensions/) — vendored from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) @ `4dd9683`; authoring [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) (Apache-2.0, ~250 web platform guides + MV3 extension skill); [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [skills/README.md](cursor-claude-codex/skills/README.md), [nice-projects](nice-projects/README.md), [developers path](docs/paths/developers.md); counts **410** agent skills · **71** upstream catalog ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
 
 ## [1.6.0] - 2026-11-02
 
