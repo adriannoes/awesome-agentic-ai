@@ -141,6 +141,12 @@ Minimal and clean examples of machine learning algorithms and implementations. W
 
 Annotated PyTorch implementations of **60+** deep learning papers with explanations rendered at [nn.labml.ai](https://nn.labml.ai/index.html) (transformers, optimizers, GANs, RL, distillation, …). **Not vendored** in this repo — use the site or clone upstream. Hub pointer: [labml-annotated-papers/README.md](labml-annotated-papers/README.md). Pairs with [papers/](../papers/) PDFs and [understanding-deep-learning/](understanding-deep-learning/) chapter notebooks.
 
+### tech-oa-interview-questions (link-only)
+
+**Source:** [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) · **License:** not declared upstream · **~7k ★**
+
+Community **OA / interview question bank** (515+ companies; coding, system design, LLD, SQL, AI-coding formats) with [fastprep.io](https://www.fastprep.io) practice links — **not vendored** (large generated Markdown). Hub pointer: [tech-oa-interview-questions/README.md](tech-oa-interview-questions/README.md). Pairs with [nice-projects § Interview prep](../nice-projects/README.md#interview--online-assessment-link-only) and [docs/paths/developers.md](../docs/paths/developers.md).
+
 ### understanding-deep-learning
 
 **Source:** [udlbook/udlbook](https://github.com/udlbook/udlbook)

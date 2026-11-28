@@ -2,7 +2,7 @@
 
 Counts verified against the repo tree when this file is updated. After catalog changes, refresh the table and the headline numbers in [README.md](../README.md) so they match the tree.
 
-**Last verified:** 2026-11-14
+**Last verified:** 2026-11-27
 
 | Resource | Count | Entry point |
 |----------|------:|-------------|
@@ -10,7 +10,7 @@ Counts verified against the repo tree when this file is updated. After catalog c
 | Cursor slash commands | **8** | [cursor-claude-codex/commands/](../cursor-claude-codex/commands/) |
 | Coding & stack rules | **21** | [cursor-claude-codex/coding/](../cursor-claude-codex/coding/) |
 | Upstream sources integrated (Credits table) | **42** | [cursor-claude-codex/README.md](../cursor-claude-codex/README.md#credits--sources) |
-| Upstream repos catalogued (vendored + link-only) | **72** | [cursor-claude-codex/references/upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md) |
+| Upstream repos catalogued (vendored + link-only) | **73** | [cursor-claude-codex/references/upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md) |
 | OpenClaw agents catalogued | **36** | [openclaw/README.md](../openclaw/README.md) |
 | OpenClaw skills indexed (snapshot) | **5,380** | [openclaw/skills/README.md](../openclaw/skills/README.md) |
 | GitHub projects to watch | **119** | [nice-projects/README.md](../nice-projects/README.md) |

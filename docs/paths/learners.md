@@ -25,5 +25,6 @@ Foundations → textbooks → notebooks → agents.
 | Small-model alignment | [research/smol-course/](../../research/smol-course/) |
 | Full catalog | [research/README.md](../../research/README.md) |
 | External courses & catalogs | [nice-projects § Study material](../../nice-projects/README.md#study-material-) · [docs/ecosystem.md](../../docs/ecosystem.md) |
+| Tech OA / interview question bank (link-only) | [research/tech-oa-interview-questions/](../../research/tech-oa-interview-questions/) · [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) |
 
 ← [Hub README](../../README.md)

@@ -52,6 +52,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Impeccable (frontend craft + detector) | ✅ 1 skill (sparse) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
 | Modern Web Guidance (web platform) | ✅ 2 skills | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
 | book-to-skill (document → skill) | ✅ 1 skill + Python runtime | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| Tech OA & Interview Questions | ❌ link only | [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) |
 | Understand-Anything (code knowledge graphs) | ❌ link only | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | Hallmark (anti-slop design) | ❌ link only | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | mblode agent-skills (UI/docs/PR/release pack) | ❌ link only | [mblode/agent-skills](https://github.com/mblode/agent-skills) |
@@ -855,6 +856,22 @@ pip install "git+https://github.com/virgiliojr94/book-to-skill.git"
 ```
 
 **Fit for this hub:** Turn [learning/](../../learning/) and [research/](../../research/) PDFs into agent-navigable skills; pairs with [writing-skills](../skills/writing-skills/) (manual authoring), [autoresearch](../skills/autoresearch/) (post-hoc skill optimization), and hub textbook/notebook paths in [docs/paths/learners.md](../../docs/paths/learners.md).
+
+---
+
+## [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions)
+
+**License:** No SPDX declared on GitHub (2026-11-27). **~7.0k ★.** Explored @ `ea75b5b`.
+
+**What it is:** Community-maintained, **daily-updated** index of tech company **OAs and interview questions** (515+ companies). Rows link to practice on [fastprep.io](https://www.fastprep.io). Formats: **4,422** coding, **760** system design, **244** AI coding, **235** low-level design, **91** SQL (upstream format pages, Nov 2026). Maintainer workflows reconcile FastPrep catalogs hourly; submissions via [OA issue template](https://github.com/perixtar/2026-Tech-OA-by-FastPrep/issues/new?template=oa-submission.yml).
+
+**Link-only in this hub:** [research/tech-oa-interview-questions/README.md](../../research/tech-oa-interview-questions/README.md). Not vendored — ~3 MB generated Markdown (`README.md`, `question-bank/`, `formats/`) with live upstream sync.
+
+```bash
+git clone --depth 1 https://github.com/perixtar/Tech-OA-Interview-Questions.git
+```
+
+**Fit for this hub:** Interview/OA discovery for developers — complements [system-design-notes](https://github.com/liquidslr/system-design-notes) and [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources); **AI coding** rows pair with agent harness papers in [papers/agents-and-engineering/](../../papers/agents-and-engineering/). Distinct from vendored [every-hiring-automations-kit](../skills/every-hiring-automations-kit/) (hiring workflow ops).
 
 ---
 
