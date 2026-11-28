@@ -4,7 +4,7 @@ This directory contains research papers and resources on Large Language Models (
 
 ## Overview
 
-The collection includes: (1) **foundation models for code** (external references to key code-LLM papers); (2) **agent research** (external paper lists and surveys); (3) **108 PDFs** in `papers/`, organized into thematic subfolders — from classic AI foundations through contemporary agent and alignment research; (4) **external paper collections** (HN-backed reading paths, survey companions, open-models essays) — link-only, not vendored.
+The collection includes: (1) **foundation models for code** (external references to key code-LLM papers); (2) **agent research** (external paper lists and surveys); (3) **110 PDFs** in `papers/`, organized into thematic subfolders — from classic AI foundations through contemporary agent and alignment research; (4) **external paper collections** (HN-backed reading paths, survey companions, open-models essays) — link-only, not vendored.
 
 ## Directory structure
 
@@ -15,11 +15,11 @@ papers/
 ├── foundation-models/             # 11 — Transformers, BERT, GPT, MoE, CLIP, scaling laws (2017–2022)
 ├── alignment-and-post-training/   # 3 — PPO, RLHF / InstructGPT, DPO
 ├── generative-models/             # 2 — GANs, diffusion models
-├── agents-and-engineering/        # 27 — agents, harnesses, ReAct, context/memory, code evaluation, skill evolution
+├── agents-and-engineering/        # 28 — agents, harnesses, ReAct, context/memory, code evaluation, skill evolution
 ├── reliability-and-reasoning/     # 11 — CoT, process supervision, hallucinations, reasoning, LLM-as-judge
 ├── models-and-training/           # 17 — frontier reports, LoRA, Mixtral, world models, fine-tuning, DeepSeek, Kimi K3
 ├── open-models/                   # 8 — release gradient, societal impact, OLMo/Pythia, distillation; essays via [Nathan Lambert reading list](open-models/README.md#external-reading-link-only)
-├── ethics-risks-and-society/      # 7 — risks, work, autonomy
+├── ethics-risks-and-society/      # 8 — risks, work, autonomy, economic organization
 └── perspectives-and-futures/      # 5 — long-term visions of AI, RSI roadmaps
 ```
 
@@ -88,6 +88,7 @@ Code companion (annotated PyTorch per paper): [labmlai/annotated_deep_learning_p
 - **Autodata: An agentic data scientist to create high quality synthetic data** (Kulikov et al., Meta) — agentic framework for iterative synthetic training and benchmark data creation with meta-optimized data-scientist agents (Agentic Self-Instruct); [arXiv:2606.25996](https://arxiv.org/abs/2606.25996) (2026.06).
 - **Agents of Chaos**
 - **Beyond Synthetic Benchmarks: Evaluating LLM Performance on Real-World Class-Level Code Generation**
+- **[Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](agents-and-engineering/Writing%20Code%20vs.%20Shipping%20Code_%20Productivity%20Effects%20Across%20Generations%20of%20AI%20Coding%20Tools.pdf)** (Demirer, Musolff & Yang) — field/lab evidence on how successive generations of AI coding assistants change code output versus shipped software productivity; [NBER Working Paper 35275](https://www.nber.org/papers/w35275) (May 2026, rev. Sep 2026). Pairs with *[Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents](agents-and-engineering/Harness%20Engineering_%20Anatomy%2C%20Architecture%2C%20and%20Evolution%20of%20Coding%20Agents.pdf)*, *Beyond Synthetic Benchmarks* in this folder, *Measuring Agents in Production*, and the hub's [agent skills](../cursor-claude-codex/skills/README.md) catalog.
 - **[CodeMidas: Scaling Agentic Coding RL Environments from Code Itself](agents-and-engineering/CodeMidas_%20Scaling%20Agentic%20Coding%20RL%20Environments%20from%20Code%20Itself.pdf)** (Ye et al., Xiaomi / PKU / HKU) — agentic pipeline turns implemented functionality in open-source codebases into executable RL environments (behavioral specs, execution-grounded tests, rollout filtering); 5,545 tasks from 3,185 repos across 23 languages; GRPO on MiMo-V2.5 lifts DeepSWE (+11.7%), ProgramBench (+17%), Terminal-Bench v2.1 (+8.5%); [arXiv:2609.22068](https://arxiv.org/abs/2609.22068) (2026.09). Pairs with *Beyond Synthetic Benchmarks* in this folder, [Harness engineering](agents-and-engineering/Harness%20engineering_%20leveraging%20Codex%20in%20an%20agent-first%20world%20_%20OpenAI.pdf), and [Grounded Skill Synthesis from Code at Scale](agents-and-engineering/Grounded%20Skill%20Synthesis%20from%20Code%20at%20Scale%20for%20Agentic%20Intelligence.pdf) (code-as-training-signal from repos).
 - **Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems**
 - **Evaluating and Understanding Scheming Propensity in LLM Agents**
@@ -165,6 +166,7 @@ Related frontier open-weight PDFs in [models-and-training/](models-and-training/
 - **On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?**
 - **We Won't be Missed: Work and Growth in the Era of AGI**
 - **Working with AI: Measuring the Occupational Implications of Generative AI**
+- **[Organizing Intelligence](ethics-risks-and-society/Organizing%20Intelligence.pdf)** (Imas, Koh & Legg, DeepMind) — org-economics model of competence vs coordination as AI agents sort into firms; phase transitions in firm size, employment, and wages as AI coordination improves; [arXiv:2611.05417](https://arxiv.org/abs/2611.05417) (2026.10). Pairs with *We Won't be Missed*, *Working with AI*, and *Expertise and Automation* in this folder; complements *Virtual Agent Economies* in [agents-and-engineering/](agents-and-engineering/).
 - **Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task**
 
 ### [perspectives-and-futures/](perspectives-and-futures/)
