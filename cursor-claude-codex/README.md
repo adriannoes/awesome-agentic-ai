@@ -136,6 +136,8 @@ Content integrated from the following repositories (adapted for our use, no runt
 | [EveryInc/every-hiring-automations-kit-public](https://github.com/EveryInc/every-hiring-automations-kit-public) | — | [skills/every-hiring-automations-kit/](./skills/every-hiring-automations-kit/) — 4 hiring skills + worksheets/blueprints @ `4ecc464` |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | [skills/ui-ux-pro-max/](./skills/ui-ux-pro-max/) — 7 design-intelligence skills (catalogs, brand, tokens, slides, banners, styling) |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | [skills/impeccable/](./skills/impeccable/) — frontend craft commands + anti-pattern detector (sparse copy) |
+| [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Apache-2.0 | [skills/modern-web-guidance/](./skills/modern-web-guidance/) (guides corpus) + [skills/chrome-extensions/](./skills/chrome-extensions/) — from distribution [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) @ `4dd9683` |
+| [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | MIT | [skills/book-to-skill/](./skills/book-to-skill/) — document→skill converter + Python extractors @ `e7bb659` (v1.4.0) |
 
-**408** agent skills total — full index: [skills/README.md](./skills/README.md).  
+**411** agent skills total — full index: [skills/README.md](./skills/README.md).  
 Additional upstream projects (link-only + OpenClaw snapshots): [upstream-repos-catalog.md](./references/upstream-repos-catalog.md) · [nice-projects/README.md](../nice-projects/README.md).

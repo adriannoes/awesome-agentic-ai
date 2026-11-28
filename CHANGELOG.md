@@ -8,7 +8,31 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
-- Link-only: **landedjobs/ai-engineer-portfolio-projects** in `nice-projects/README.md` (Study material → Learn AI agents); project count 118 → 119 in `README.md`, `AGENTS.md`, `docs/stats.md`, `docs/about.md`, `cursor-claude-codex/README.md`.
+## [1.6.1] - 2026-11-28
+
+Web platform skills, book-to-skill, interview/OA catalog, portfolio study list, and two labor/productivity papers.
+
+### Highlights
+
+- **411** agent skills · **110** papers (11 themes) · **201** notebooks · **9** textbooks
+- **119** curated GitHub projects · **73** upstream repos (catalog) · **5,380** OpenClaw skills · **18** industry reports
+- Vendored: [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance), [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
+- Papers: *Organizing Intelligence* ([arXiv:2611.05417](https://arxiv.org/abs/2611.05417)), *Writing Code vs. Shipping Code* ([NBER w35275](https://www.nber.org/papers/w35275))
+- Link-only: [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions), [landedjobs/ai-engineer-portfolio-projects](https://github.com/landedjobs/ai-engineer-portfolio-projects)
+
+### Added
+
+- **Skills / Modern Web Guidance:** [cursor-claude-codex/skills/modern-web-guidance/](cursor-claude-codex/skills/modern-web-guidance/) + [chrome-extensions/](cursor-claude-codex/skills/chrome-extensions/) — vendored from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) @ `4dd9683`; authoring [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) (Apache-2.0)
+- **Skills / book-to-skill:** [cursor-claude-codex/skills/book-to-skill/](cursor-claude-codex/skills/book-to-skill/) — vendored [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) @ `e7bb659` (MIT)
+- **Papers / ethics-risks-and-society:** [Organizing Intelligence](papers/ethics-risks-and-society/Organizing%20Intelligence.pdf) (Imas, Koh & Legg) — [arXiv:2611.05417](https://arxiv.org/abs/2611.05417)
+- **Papers / agents-and-engineering:** [Writing Code vs. Shipping Code](papers/agents-and-engineering/Writing%20Code%20vs.%20Shipping%20Code_%20Productivity%20Effects%20Across%20Generations%20of%20AI%20Coding%20Tools.pdf) (Demirer, Musolff & Yang) — [NBER w35275](https://www.nber.org/papers/w35275)
+- **Catalog (link-only):** [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) — [research/tech-oa-interview-questions/](research/tech-oa-interview-questions/)
+- **Catalog (link-only):** [landedjobs/ai-engineer-portfolio-projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) — [nice-projects](nice-projects/README.md) (Study material → Learn AI agents)
+
+### Changed
+
+- Hub counts: **408** → **411** agent skills; **108** → **110** papers; curated GitHub projects **118** → **119**; upstream catalog **70** → **73** ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
+- Cross-doc pass: skills index, persona paths, [ecosystem](docs/ecosystem.md), [research/README.md](research/README.md)
 
 ## [1.6.0] - 2026-11-02
 
@@ -301,7 +325,8 @@ Initial hub launch ([#1](https://github.com/adriannoes/awesome-agentic-ai/pull/1
 - Root README with quick-start paths for PMs, Designers, Developers, and Learners
 - Foundation folders: cursor rules, prompts, n8n templates, research
 
-[Unreleased]: https://github.com/adriannoes/awesome-agentic-ai/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/adriannoes/awesome-agentic-ai/compare/v1.6.1...HEAD
+[1.6.1]: https://github.com/adriannoes/awesome-agentic-ai/releases/tag/v1.6.1
 [1.6.0]: https://github.com/adriannoes/awesome-agentic-ai/releases/tag/v1.6.0
 [1.5.0]: https://github.com/adriannoes/awesome-agentic-ai/releases/tag/v1.5.0
 [1.4.0]: https://github.com/adriannoes/awesome-agentic-ai/releases/tag/v1.4.0

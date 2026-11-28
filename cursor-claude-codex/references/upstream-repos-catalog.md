@@ -50,6 +50,9 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | PPT Master (native PPTX workflow) | ✅ 1 skill | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) |
 | UI UX Pro Max (design catalogs) | ✅ 7 skills | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | Impeccable (frontend craft + detector) | ✅ 1 skill (sparse) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| Modern Web Guidance (web platform) | ✅ 2 skills | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
+| book-to-skill (document → skill) | ✅ 1 skill + Python runtime | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
+| Tech OA & Interview Questions | ❌ link only | [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) |
 | Understand-Anything (code knowledge graphs) | ❌ link only | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | Hallmark (anti-slop design) | ❌ link only | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | mblode agent-skills (UI/docs/PR/release pack) | ❌ link only | [mblode/agent-skills](https://github.com/mblode/agent-skills) |
@@ -811,6 +814,64 @@ npx skills add hugohe3/ppt-master
 **Install upstream (alternative):** `npx impeccable install` for live-browser + hooks.
 
 **Fit for this hub:** Command + detector layer vs [design-md](#google-labs-codedesignmd) format spec vs [frontend-design](../skills/frontend-design/) (shorter aesthetic baseline). `init` writes a related `DESIGN.md` + `PRODUCT.md`.
+
+---
+
+## [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+
+**License:** Apache-2.0. **Authoring repo ~5.7k ★** (2026-11-14). **Distribution repo** [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) **~13.9k ★**. Docs: [developer.chrome.com/docs/modern-web-guidance](https://developer.chrome.com/docs/modern-web-guidance). npm: `modern-web-guidance`.
+
+**What it is:** Stewarded **modern web platform** guidance for coding agents (Chrome, Edge, Firefox, MDN + community). The **-src** repo authors guides, runs evals, and builds the distributable skill + CLI; [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) ships `skills/` and the `npx modern-web-guidance` package (`search`, `retrieve`, `legacy-scan`, install wizard).
+
+**Vendored in this hub (as of 2026-11-14):**
+
+- [skills/modern-web-guidance/](../skills/modern-web-guidance/) — `SKILL.md` + bundled `guides/` (~209 files) from distribution @ `4dd9683`
+- [skills/chrome-extensions/](../skills/chrome-extensions/) — Manifest V3 + Web Store skill + `references/` from the same pin
+
+Omitted: CLI/npm build artifacts, plugin JSON, eval dashboard, monorepo app code under **-src**.
+
+**Install upstream (alternative):**
+
+```bash
+npx modern-web-guidance@latest install
+```
+
+**Fit for this hub:** Platform-correct HTML/CSS/JS before frameworks — complements [web-design-guidelines](../skills/web-design-guidelines/) (Vercel UI audit), [react-best-practices](../skills/react-best-practices/) (React perf), and [impeccable](#pbakausimpeccable) (visual craft). Pair `modern-web-guidance` for API/Baseline/fallback choices; use `chrome-extensions` only for extension/MV3 work.
+
+---
+
+## [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
+
+**License:** MIT. **~37.9k ★** (2026-11-14). **v1.4.0** on PyPI-shaped `pyproject.toml`. Docs: [Read the Docs](https://book-to-skill.readthedocs.io).
+
+**What it is:** Agent skill + Python extractor that turns technical books, folders, or mixed sources into **on-demand study skills** (`SKILL.md`, `chapters/`, glossary, patterns) following the [Agent Skills](https://github.com/agentskills/agentskills) standard. Claims large token savings vs dumping full PDFs into context ([performance methodology](https://github.com/virgiliojr94/book-to-skill/blob/main/docs/performance.md)).
+
+**Vendored in this hub (as of 2026-11-14):** [skills/book-to-skill/](../skills/book-to-skill/) — `SKILL.md`, `scripts/extract.py`, `book_to_skill/`, `tools/`, `pyproject.toml` @ `e7bb659`. Omitted: tests, MkDocs site tree, eval fixtures, CI.
+
+**Install upstream (alternative):**
+
+```bash
+npx skills add virgiliojr94/book-to-skill
+pip install "git+https://github.com/virgiliojr94/book-to-skill.git"
+```
+
+**Fit for this hub:** Turn [learning/](../../learning/) and [research/](../../research/) PDFs into agent-navigable skills; pairs with [writing-skills](../skills/writing-skills/) (manual authoring), [autoresearch](../skills/autoresearch/) (post-hoc skill optimization), and hub textbook/notebook paths in [docs/paths/learners.md](../../docs/paths/learners.md).
+
+---
+
+## [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions)
+
+**License:** No SPDX declared on GitHub (2026-11-27). **~7.0k ★.** Explored @ `ea75b5b`.
+
+**What it is:** Community-maintained, **daily-updated** index of tech company **OAs and interview questions** (515+ companies). Rows link to practice on [fastprep.io](https://www.fastprep.io). Formats: **4,422** coding, **760** system design, **244** AI coding, **235** low-level design, **91** SQL (upstream format pages, Nov 2026). Maintainer workflows reconcile FastPrep catalogs hourly; submissions via [OA issue template](https://github.com/perixtar/2026-Tech-OA-by-FastPrep/issues/new?template=oa-submission.yml).
+
+**Link-only in this hub:** [research/tech-oa-interview-questions/README.md](../../research/tech-oa-interview-questions/README.md). Not vendored — ~3 MB generated Markdown (`README.md`, `question-bank/`, `formats/`) with live upstream sync.
+
+```bash
+git clone --depth 1 https://github.com/perixtar/Tech-OA-Interview-Questions.git
+```
+
+**Fit for this hub:** Interview/OA discovery for developers — complements [system-design-notes](https://github.com/liquidslr/system-design-notes) and [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources); **AI coding** rows pair with agent harness papers in [papers/agents-and-engineering/](../../papers/agents-and-engineering/). Distinct from vendored [every-hiring-automations-kit](../skills/every-hiring-automations-kit/) (hiring workflow ops).
 
 ---
 

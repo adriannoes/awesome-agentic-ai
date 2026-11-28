@@ -49,6 +49,7 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 
 - [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) — Software and architecture design patterns
 - [awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) — System design concepts and interview prep
+- [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) — Community tech OA/interview question bank (515+ companies, FastPrep practice links; [hub pointer](../research/tech-oa-interview-questions/))
 - [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) — Patterns of scalable, reliable, large-scale systems
 - [system-design-notes](https://github.com/liquidslr/system-design-notes) — Community notes for *System Design Interview* ([nice-projects](../nice-projects/README.md#systems-ml-infra--deep-learning-reading))
 - [Technical-Engineering-Articles](https://github.com/harshit3011/Technical-Engineering-Articles) — MIT index of HLD/LLD, backend, distributed systems, and AI-engineering threads on X ([nice-projects](../nice-projects/README.md#systems-ml-infra--deep-learning-reading))
