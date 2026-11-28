@@ -51,6 +51,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | UI UX Pro Max (design catalogs) | ✅ 7 skills | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
 | Impeccable (frontend craft + detector) | ✅ 1 skill (sparse) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
 | Modern Web Guidance (web platform) | ✅ 2 skills | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) |
+| book-to-skill (document → skill) | ✅ 1 skill + Python runtime | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) |
 | Understand-Anything (code knowledge graphs) | ❌ link only | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | Hallmark (anti-slop design) | ❌ link only | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
 | mblode agent-skills (UI/docs/PR/release pack) | ❌ link only | [mblode/agent-skills](https://github.com/mblode/agent-skills) |
@@ -835,6 +836,25 @@ npx modern-web-guidance@latest install
 ```
 
 **Fit for this hub:** Platform-correct HTML/CSS/JS before frameworks — complements [web-design-guidelines](../skills/web-design-guidelines/) (Vercel UI audit), [react-best-practices](../skills/react-best-practices/) (React perf), and [impeccable](#pbakausimpeccable) (visual craft). Pair `modern-web-guidance` for API/Baseline/fallback choices; use `chrome-extensions` only for extension/MV3 work.
+
+---
+
+## [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
+
+**License:** MIT. **~37.9k ★** (2026-11-14). **v1.4.0** on PyPI-shaped `pyproject.toml`. Docs: [Read the Docs](https://book-to-skill.readthedocs.io).
+
+**What it is:** Agent skill + Python extractor that turns technical books, folders, or mixed sources into **on-demand study skills** (`SKILL.md`, `chapters/`, glossary, patterns) following the [Agent Skills](https://github.com/agentskills/agentskills) standard. Claims large token savings vs dumping full PDFs into context ([performance methodology](https://github.com/virgiliojr94/book-to-skill/blob/main/docs/performance.md)).
+
+**Vendored in this hub (as of 2026-11-14):** [skills/book-to-skill/](../skills/book-to-skill/) — `SKILL.md`, `scripts/extract.py`, `book_to_skill/`, `tools/`, `pyproject.toml` @ `e7bb659`. Omitted: tests, MkDocs site tree, eval fixtures, CI.
+
+**Install upstream (alternative):**
+
+```bash
+npx skills add virgiliojr94/book-to-skill
+pip install "git+https://github.com/virgiliojr94/book-to-skill.git"
+```
+
+**Fit for this hub:** Turn [learning/](../../learning/) and [research/](../../research/) PDFs into agent-navigable skills; pairs with [writing-skills](../skills/writing-skills/) (manual authoring), [autoresearch](../skills/autoresearch/) (post-hoc skill optimization), and hub textbook/notebook paths in [docs/paths/learners.md](../../docs/paths/learners.md).
 
 ---
 

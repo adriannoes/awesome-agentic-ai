@@ -16,7 +16,7 @@ This repository is a **knowledge hub**, not an application. People connect an ag
 
 If a number in prose disagrees with the tree, recount from the tree (for example `find cursor-claude-codex/skills -name SKILL.md | wc -l`) and update [docs/stats.md](docs/stats.md) plus [README.md](README.md).
 
-**Snapshot (2026-11-14):** 410 agent skills · 108 papers (11 themes) · 201 notebooks · 9 textbooks · 18 industry reports · 119 curated GitHub projects · 14 prompt snapshots · 21 n8n templates · 8 slash commands · 21 coding rules · 41 upstream rows (Credits) · 71 upstream repos (catalog) · 36 OpenClaw agents · 5,380 OpenClaw skills (index snapshot).
+**Snapshot (2026-11-14):** 411 agent skills · 108 papers (11 themes) · 201 notebooks · 9 textbooks · 18 industry reports · 119 curated GitHub projects · 14 prompt snapshots · 21 n8n templates · 8 slash commands · 21 coding rules · 42 upstream rows (Credits) · 72 upstream repos (catalog) · 36 OpenClaw agents · 5,380 OpenClaw skills (index snapshot).
 
 ## Use a skill
 
@@ -77,4 +77,4 @@ When you summarize a paper, name the local PDF path and the arXiv id from [paper
 - Treat [nice-projects/](nice-projects/) or [docs/ecosystem.md](docs/ecosystem.md) as code that lives in this clone.
 - Restyle or “clean up” third-party `SKILL.md` trees (OpenClaw index, cybersecurity skills, notebooks) unless that was the task.
 - Invent counts, star counts, or arXiv ids.
-- Confuse the **410** Cursor / Claude / Codex skills with the **5,380** OpenClaw skills. They are different catalogs.
+- Confuse the **411** Cursor / Claude / Codex skills with the **5,380** OpenClaw skills. They are different catalogs.

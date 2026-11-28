@@ -5,7 +5,7 @@ Foundations → textbooks → notebooks → agents.
 ## Foundations
 
 1. Start with [nn-zero-to-hero](../../research/nn-zero-to-hero/) (Karpathy's Zero to Hero)
-2. Read [learning/README.md](../../learning/README.md) to pick a textbook
+2. Read [learning/README.md](../../learning/README.md) to pick a textbook — optional: turn a PDF into an on-demand study skill with [book-to-skill](../../cursor-claude-codex/skills/book-to-skill/) ([virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill))
 3. Follow [understanding-deep-learning](../../research/understanding-deep-learning/) chapter-by-chapter (pairs with Prince's UDL PDF)
 
 ## Build agents

@@ -6,11 +6,11 @@ Counts verified against the repo tree when this file is updated. After catalog c
 
 | Resource | Count | Entry point |
 |----------|------:|-------------|
-| Agent skills (Cursor / Claude / Codex) | **410** | [cursor-claude-codex/skills/README.md](../cursor-claude-codex/skills/README.md) |
+| Agent skills (Cursor / Claude / Codex) | **411** | [cursor-claude-codex/skills/README.md](../cursor-claude-codex/skills/README.md) |
 | Cursor slash commands | **8** | [cursor-claude-codex/commands/](../cursor-claude-codex/commands/) |
 | Coding & stack rules | **21** | [cursor-claude-codex/coding/](../cursor-claude-codex/coding/) |
-| Upstream sources integrated (Credits table) | **41** | [cursor-claude-codex/README.md](../cursor-claude-codex/README.md#credits--sources) |
-| Upstream repos catalogued (vendored + link-only) | **71** | [cursor-claude-codex/references/upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md) |
+| Upstream sources integrated (Credits table) | **42** | [cursor-claude-codex/README.md](../cursor-claude-codex/README.md#credits--sources) |
+| Upstream repos catalogued (vendored + link-only) | **72** | [cursor-claude-codex/references/upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md) |
 | OpenClaw agents catalogued | **36** | [openclaw/README.md](../openclaw/README.md) |
 | OpenClaw skills indexed (snapshot) | **5,380** | [openclaw/skills/README.md](../openclaw/skills/README.md) |
 | GitHub projects to watch | **119** | [nice-projects/README.md](../nice-projects/README.md) |
