@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **119** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **120** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -23,6 +23,7 @@ A curated collection of **119** interesting open-source projects worth exploring
 - **[Xquik](https://github.com/Xquik-dev/x-twitter-scraper)** - X/Twitter data API with REST, MCP, and webhook workflows.
 
 ### MCP & agent integrations
+- **[z99wE/soloknuckle](https://github.com/z99wE/soloknuckle)** — ISC local production-hygiene CLI and MCP server: secret scanning, a destructive-command firewall, mutation and flaky-test gates, and verdicts agents can call.
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MIT curated catalog (~93k ★) of Model Context Protocol servers (filesystem, databases, SaaS APIs, browsers, …). Pairs with MCP papers in [papers/agents-and-engineering/](../papers/agents-and-engineering/) (e.g. *MCP Server Architecture Patterns*), the MCP chapter in [*Hitchhiker's Guide to Agentic AI*](../learning/Hitchhikers_Guide_to_Agentic_AI.pdf), and [agents-course](https://github.com/huggingface/agents-course) (MCP unit).
 
 ### Security research & reversing (link-only)
