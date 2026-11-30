@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
+- Link-only: [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) (ISC local hygiene CLI + MCP server) — added to nice-projects and synced hub project count 119 → 120.
 
 ## [1.6.1] - 2026-11-28
 
