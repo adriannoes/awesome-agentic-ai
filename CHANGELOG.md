@@ -8,7 +8,7 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
-- Link-only: **Akii SEO & AI Search Optimizer** in `nice-projects/README.md` under Agent skills. Recounted live project entries and synced count references to 123.
+- Link-only: **Akii SEO & AI Search Optimizer** in `nice-projects/README.md` under Agent skills. Added its upstream catalogue and ecosystem references. Recounted 123 project links and 74 upstream entries.
 
 ## [1.6.1] - 2026-11-28
 

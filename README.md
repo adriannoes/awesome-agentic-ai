@@ -52,7 +52,7 @@ Copy a skill into another project only when you want it outside this hub. Paths 
 | Papers | **110** PDFs · 11 themes | [papers/README.md](papers/README.md) |
 | n8n templates | **21** workflows | [n8n-templates/](n8n-templates/) |
 
-**Agent orientation:** [AGENTS.md](AGENTS.md) · **Upstream catalog (73 repos):** [cursor-claude-codex/references/upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md) · **Docs:** [docs/README.md](docs/README.md) · **External lists:** [docs/ecosystem.md](docs/ecosystem.md)
+**Agent orientation:** [AGENTS.md](AGENTS.md) · **Upstream catalog (74 repos):** [cursor-claude-codex/references/upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md) · **Docs:** [docs/README.md](docs/README.md) · **External lists:** [docs/ecosystem.md](docs/ecosystem.md)
 
 ## Contributing
 
