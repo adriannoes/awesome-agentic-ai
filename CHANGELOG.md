@@ -8,6 +8,8 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+- Link-only: **Akii SEO & AI Search Optimizer** in `nice-projects/README.md` under Agent skills. Recounted live project entries and synced count references to 123.
+
 ## [1.6.1] - 2026-11-28
 
 Web platform skills, book-to-skill, interview/OA catalog, portfolio study list, and two labor/productivity papers.
