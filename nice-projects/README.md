@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **123** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **127** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -17,6 +17,7 @@ A curated collection of **123** interesting open-source projects worth exploring
 - **[square-ui](https://github.com/ln-dev7/square-ui)** - Collection of beautifully crafted open-source layouts UI built with shadcn/ui.
 - **[mapcn](https://github.com/AnmolSaini16/mapcn)** - Beautiful map components. 100% Free, Zero config, one command setup.
 - **[Rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software.
+- **[dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)** — AGPL-3.0 unofficial Bitwarden-compatible server in Rust (~72.2k ★). Self-host; official Bitwarden clients talk to it. Link-only (server, not a skill). Report bugs upstream, not to Bitwarden support. Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#dani-garciavaultwarden).
 
 ### Web Crawling & Data
 - **[teracrawl](https://github.com/BrowserCash/teracrawl)** - High-performance web crawler API optimized for LLMs. Turn any search or website into clean Markdown using remote browsers.
@@ -28,6 +29,7 @@ A curated collection of **123** interesting open-source projects worth exploring
 ### Security research & reversing (link-only)
 
 - **[morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering)** — CC0 task-oriented catalog (~350★, Oct 2026) of binaries, mobile/firmware, malware-analysis, and protocol RE tools—including **MCP bridges** for Ghidra/IDA/debuggers—with lychee link CI and maintainer intake notes. ⚠️ **Young list** (launched Oct 2026); top banner promotes [REA](https://github.com/morluto/rea); hub does **not** vet every outbound download. **Authorized targets / isolated lab only.** Pairs with vendored [bug-hunter](../cursor-claude-codex/skills/bug-hunter/) (web) and [anthropic-cybersecurity-skills](../cursor-claude-codex/skills/anthropic-cybersecurity-skills/) (DFIR playbooks). Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#morlutoawesome-reverse-engineering).
+- **[akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk)** — Apache-2.0 and MIT Rust SDK (64 ★) for retro-PC launchers an agent can build from playbooks, using the [REA](https://github.com/morluto/rea) MCP. The game stays outside the repo. **Own copies / isolated lab only.** Link-only. Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#akitaonrailsrea-launcher-sdk).
 
 ## AI/ML 🤖
 
@@ -87,6 +89,7 @@ Structured notes (folder layout, install commands, how each fits our hub) live i
 - **[forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills)** — MIT LLM coding guidelines; vendored as [karpathy-guidelines.md](../cursor-claude-codex/best-practices/karpathy-guidelines.md).
 - **[nowork-studio/NotFair](https://github.com/nowork-studio/NotFair)** — MIT Claude Code skills for SEO, GEO, and paid ads (~3k ★): [seo/](https://github.com/nowork-studio/NotFair/tree/main/seo) (site analysis, keyword research, meta tags, schema markup, content writing), [google-ads/](https://github.com/nowork-studio/NotFair/tree/main/google-ads) (audits, wasted-spend detection, keyword & bid management), and [meta-ads/](https://github.com/nowork-studio/NotFair/tree/main/meta-ads) (ROAS, creative fatigue, audience overlap). Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - **[akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** — MIT Claude Code plugin (~80 ★) for technical SEO audits, structured data, on-page optimization, and AI visibility (public evidence or optional Ahrefs Brand Radar). Pairs with [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) for paid-ads/MCP depth vs technical page work here. ⚠️ Marketplace install; see upstream [PRIVACY.md](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/PRIVACY.md) for telemetry/opt-out.
+- **[guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover)** — MIT skill + local Python service (~29.8k ★, v0.7.0): strips AI provenance marks from text and files **you own** (`remove-ai-marks`, `clean-user-facing-text`). Link-only. The repo also ships a `stealer/` research module; this hub does not document it. Install via `python3 install_skill.py --skill remove-ai-marks --target cursor`. Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#guillaumemeyerwatermarks-remover).
 - **[igoruehara/spec-driven](https://github.com/igoruehara/spec-driven)** — MIT Spec-Driven Development pipeline (Lean Inception → DDD → Technical Design Docs → SDD) with 15 Claude Code skills + templates + audit scripts + CI workflow. Upstream is pt-BR; this hub translated the prose to English to keep the repo consistent. Vendored at [cursor-claude-codex/skills/igoruehara-spec-driven/](../cursor-claude-codex/skills/igoruehara-spec-driven/) + [cursor-claude-codex/product-management/igoruehara-sdd/](../cursor-claude-codex/product-management/igoruehara-sdd/); install upstream via `npx @igoruehara/spec-driven@latest`.
 - **[NVIDIA/skills](https://github.com/NVIDIA/skills)** — Official NVIDIA agent-skills catalog (~1.8k ★, Apache-2.0/CC-BY-4.0): ~230+ skills across 30+ NVIDIA product families (cuOpt, NeMo, TAO Toolkit, Jetson, VSS, MONAI, Megatron-Core, DALI, Holoscan, DeepStream, CUDA-Q, …). Daily-synced signed mirror — link-only here; install specific skills via `npx skills add nvidia/skills`.
 - **[pengsida/learning_research](https://github.com/pengsida/learning_research)** — Human-facing research-methodology guide (Chinese, ~12.8k ★) for Ph.D. students by Peng Sida — finding problems, running experiments, writing/rebuttal/presenting. ⚠️ No license declared — link-only; the bulk of content lives on a living Notion doc.
@@ -149,6 +152,7 @@ Always-on **Grok Bot** teammates (xAI + Cursor, beta 2026-08-11): each bot share
 
 ### Agent Platforms
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
+- **[ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive)** — Apache-2.0 virtual executive (~5.9k ★): one voice, nine specialists, approval gates, MCP server, FastAPI + Next.js. Link-only (full app). Site: [openexecutive.ai](https://openexecutive.ai). Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#foreactlabsopenexecutive).
 
 ### Research workspaces
 

@@ -9,6 +9,7 @@ adapted for a knowledge hub (content batches, not library APIs).
 ## [Unreleased]
 
 - Link-only: **Akii SEO & AI Search Optimizer** in `nice-projects/README.md` under Agent skills. Added its upstream catalogue and ecosystem references. Recounted 123 project links and 74 upstream entries.
+- **Catalog (link-only):** [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) (Apache-2.0 virtual executive), [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) (AGPL-3.0 Bitwarden-compatible server), [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) (Apache-2.0/MIT retro launchers, own games only), [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) (MIT AI-provenance hygiene; `stealer/` not documented) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md); counts **127** nice-projects · **78** upstream catalog ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
 
 ## [1.6.1] - 2026-11-28
 
