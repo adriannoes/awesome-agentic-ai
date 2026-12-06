@@ -81,6 +81,10 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Carrossel (brand social carousels) | ❌ link only | [guilhermealvestech/carrossel-skill](https://github.com/guilhermealvestech/carrossel-skill) |
 | OpenMontage (agentic video studio) | ❌ link only | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
 | Elephant-Goldfish Model (EGM design) | ❌ link only | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
+| Open Executive (virtual exec team) | ❌ link only | [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) |
+| Vaultwarden (Bitwarden-compatible server) | ❌ link only | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) |
+| rea-launcher-sdk (retro launchers) | ❌ link only | [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) |
+| watermarks-remover (AI provenance hygiene) | ❌ link only | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) |
 
 ---
 
@@ -1246,6 +1250,68 @@ claude plugin install egm@egm
 Codex: `codex plugin marketplace add google/elephant-goldfish-model && codex plugin add egm@egm`. Antigravity: `agy plugin install https://github.com/google/elephant-goldfish-model`. **Goldfish reviews require fresh subagent contexts** — see [support matrix](https://github.com/google/elephant-goldfish-model/blob/main/docs/harnesses.md#support-status--contributing-other-harnesses).
 
 **Fit for this hub:** PMs and engineers doing **design-before-code** — [nice-projects § Agent skills](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [product-managers path](../../docs/paths/product-managers.md), [developers path](../../docs/paths/developers.md), [docs/ecosystem.md](../../docs/ecosystem.md#ai--development).
+
+---
+
+## [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) *(link-only)*
+
+**License:** Apache-2.0. **~5.9k ★** (2026-12-06). Site: [openexecutive.ai](https://openexecutive.ai).
+
+**What it is:** A self-hosted **virtual executive**: one voice backed by **nine** specialists (strategy, finance, people, legal, operations, marketing, product, sales, board) plus a triage agent. FastAPI + Next.js 16, ChromaDB, SQLite memory, and a scheduler that must stay **single-instance**. Channels include Slack, email, Telegram, Discord, Notion, and Confluence. It can also run as an **MCP server**. Approvals gate what it sends or does on its own. A Chrome extension can drive the page the operator already has open; upstream says it does not type passwords or card numbers.
+
+**Vendored in this hub:** **No** (link-only). Full application (`packages/`, Docker, evals), not a portable `SKILL.md` pack.
+
+**Install (upstream):** Clone and follow the README (Python 3.11+, `uv`, bring-your-own model: Claude, OpenRouter, or an OpenAI-compatible local server). Managed cloud is separate, at openexecutive.ai.
+
+**Fit for this hub:** Product managers and founders who want an approval-gated executive assistant beside [elephant-goldfish-model](#googleelephant-goldfish-model) (spec review) and vendored [igoruehara-spec-driven](../skills/igoruehara-spec-driven/). Listed in [nice-projects § Agent platforms](../../nice-projects/README.md#agent-platforms), [product-managers](../../docs/paths/product-managers.md), and [developers](../../docs/paths/developers.md).
+
+---
+
+## [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) *(link-only)*
+
+**License:** AGPL-3.0. **~72.2k ★** (2026-12-06).
+
+**What it is:** Unofficial **Bitwarden-compatible** server in Rust (formerly `bitwarden_rs`) for self-hosting. Official Bitwarden clients talk to it. Covers personal vaults, organizations, sends, attachments, and common 2FA methods. Upstream asks operators to report bugs **here**, not through Bitwarden support.
+
+**Vendored in this hub:** **No** (link-only). It is a server, not an agent skill, and AGPL-3.0 applies to modified deployments.
+
+**Install (upstream):** Container images and the admin-page wiki are in the README. Do not commit `ADMIN_TOKEN` or SMTP secrets.
+
+**Fit for this hub:** Self-hosted credential store for people running local agents and tools. Listed in [nice-projects § Development](../../nice-projects/README.md#development--productivity) and [developers](../../docs/paths/developers.md).
+
+---
+
+## [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) *(link-only)*
+
+**License:** Apache-2.0 and MIT (both license files are in the tree). **64 ★** (2026-12-06).
+
+**What it is:** Shared **Rust SDK** for retro-PC launchers (Wine/Proton, settings window, byte patches applied to a runtime copy). Each game stays in its own repo. Public launchers today: Colin McRae Rally 3 and 04, the Screamer trilogy, Sega Rally Revo, OutRun 2006. The SDK is written for a coding agent: playbooks under `docs/playbooks/`, `AGENTS.md`, and the [REA](https://github.com/morluto/rea) MCP. The installed game stays **outside** the git repo.
+
+**Vendored in this hub:** **No** (link-only). Pairs with [awesome-reverse-engineering](#morlutoawesome-reverse-engineering). Use it on games you own, in an isolated lab. This hub does not vendor the playbooks.
+
+**Install (upstream):** Clone the SDK, then follow the README (`npx rea-agents setup` for the REA MCP; `scripts/install-skills` for Claude Code). Maintenance skills the author points at live in [akitaonrails/my-skills](https://github.com/akitaonrails/my-skills) and are written for that author's machine.
+
+**Fit for this hub:** Developers building a launcher with an agent. Listed in [nice-projects § Security research](../../nice-projects/README.md#security-research--reversing-link-only) and [developers](../../docs/paths/developers.md).
+
+---
+
+## [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) *(link-only)*
+
+**License:** MIT. **~29.8k ★** (2026-12-06). Latest release noted upstream: **v0.7.0**.
+
+**What it is:** An agent skill plus a local Python HTTP service that strips **AI provenance marks** from text and files the operator owns: invisible Unicode, and C2PA / EXIF / XMP / container metadata on common image, document, and audio formats. Shipped skills: `remove-ai-marks` (calls the local service) and `clean-user-facing-text` (text only, no service).
+
+**Vendored in this hub:** **No** (link-only). The tree also contains `stealer/`, a research module aimed at SynthID-class text watermarks. This catalog does not describe how to run that module. Read the repo before you install it, and use the skill on content you own.
+
+**Install (upstream):**
+
+```bash
+python3 install_skill.py --skill remove-ai-marks --target cursor
+```
+
+Start the service with `make serve` (default `http://127.0.0.1:8765`) before `remove-ai-marks`. `clean-user-facing-text` does not need the service.
+
+**Fit for this hub:** Developers who want a local hygiene pass on their own drafts and exports. Listed in [nice-projects § Agent skills](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog) and [developers](../../docs/paths/developers.md).
 
 ---
 

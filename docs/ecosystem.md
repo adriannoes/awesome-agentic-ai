@@ -18,6 +18,9 @@ Curated third-party indexes that complement this hub. For repos we star, fork, o
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Apache-2.0 EGM plugin for spec design + fresh-subagent review (Claude Code / Codex / Antigravity; also [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 
 - [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — MIT Claude Code plugin for technical SEO, structured data, and content checks ([upstream catalogue](../cursor-claude-codex/references/upstream-repos-catalog.md#akii-technologies-ltdakii-seo-ai-search-optimizer-link-only)).
+- [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) — Apache-2.0 virtual executive team (approvals, MCP; also in [nice-projects](../nice-projects/README.md#agent-platforms))
+- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) — MIT skill that strips AI provenance marks from content you own (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) — AGPL-3.0 self-hosted Bitwarden-compatible server (also in [nice-projects](../nice-projects/README.md#development--productivity))
 
 ## Design, motion & agent video
 
@@ -40,6 +43,7 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 ## Security research (link-only)
 
 - [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) — CC0 RE tool catalog (binaries, mobile, firmware, malware, debugger MCPs); **authorized targets / lab only** (also in [nice-projects](../nice-projects/README.md#security-research--reversing-link-only); pairs with vendored [bug-hunter](../cursor-claude-codex/skills/bug-hunter/) and [anthropic-cybersecurity-skills](../cursor-claude-codex/skills/anthropic-cybersecurity-skills/))
+- [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) — Apache-2.0 / MIT agent-driven retro launchers via the REA MCP; **games you own / lab only** (also in [nice-projects](../nice-projects/README.md#security-research--reversing-link-only))
 
 ## Programming languages
 
