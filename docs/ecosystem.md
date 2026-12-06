@@ -17,6 +17,8 @@ Curated third-party indexes that complement this hub. For repos we star, fork, o
 - [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) — MIT agent design skills for landing pages (also [Design & product](#design--product) and [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Apache-2.0 EGM plugin for spec design + fresh-subagent review (Claude Code / Codex / Antigravity; also [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 
+- [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — MIT Claude Code plugin for technical SEO, structured data, and content checks ([upstream catalogue](../cursor-claude-codex/references/upstream-repos-catalog.md#akii-technologies-ltdakii-seo-ai-search-optimizer-link-only)).
+
 ## Design, motion & agent video
 
 Indexed in [nice-projects § Design, motion & agent video](../nice-projects/README.md#design-motion--agent-video-link-only) and [upstream-repos-catalog](../cursor-claude-codex/references/upstream-repos-catalog.md):

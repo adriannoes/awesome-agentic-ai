@@ -35,6 +35,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | HumanLayer / CodeLayer | ❌ link only (repo deprecated → humanlayer.com) | [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer) |
 | Claude Code Showcase | ❌ reference only | [ChrisWiles/claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) |
 | NotFair (SEO & paid ads) | ❌ link only | [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) |
+| Akii SEO & AI Search Optimizer | ❌ link only | [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) |
 | spec-driven (SDD pipeline, pt-BR) | ✅ 15 skills + templates | [igoruehara/spec-driven](https://github.com/igoruehara/spec-driven) |
 | NVIDIA skills (official catalog) | ❌ link only | [NVIDIA/skills](https://github.com/NVIDIA/skills) |
 | learning_research (research methodology) | ❌ link only | [pengsida/learning_research](https://github.com/pengsida/learning_research) |
@@ -547,6 +548,18 @@ npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-fro
 **Use here:** Link-only — not vendored in this hub. Follow upstream for plugin updates and MCP auth (OAuth via notfair.co; tokens stored in OS keychain).
 
 **Fit for this hub:** Complements dev-focused skills with growth/marketing workflows for Product Builders — SEO fixes, ad spend audits, and campaign optimization alongside the Claude Code / MCP stack already documented here.
+
+---
+
+## [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) *(link-only)*
+
+**License:** MIT, per the [upstream license](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/LICENSE).
+
+**What it is:** A Claude Code plugin for technical SEO audits, structured data, content planning, and link checks. Its visibility analysis uses public evidence or observations from a connected Ahrefs Brand Radar account.
+
+**Install:** Follow the [upstream Claude Code instructions](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer#installation). Add the Akii marketplace and install the plugin as two separate commands. The upstream [privacy notice](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/main/PRIVACY.md) documents telemetry and the opt-out.
+
+**Fit for this hub:** Helps product builders audit the website for a product they are shipping. It overlaps with NotFair's SEO workflows; Akii focuses here on technical page, structured data and content checks.
 
 ---
 
