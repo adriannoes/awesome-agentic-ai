@@ -56,6 +56,10 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Tech OA & Interview Questions | ❌ link only | [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) |
 | Understand-Anything (code knowledge graphs) | ❌ link only | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) |
 | Hallmark (anti-slop design) | ❌ link only | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
+| Stitch skills (Google Labs, Stitch MCP) | ❌ link only | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
+| Jakub Krehel interface skills | ❌ link only | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| Scroll World (3D scroll landings) | ❌ link only | [oso95/scroll-world](https://github.com/oso95/scroll-world) |
+| AI Website Cloner (Next.js template) | ❌ link only | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) |
 | mblode agent-skills (UI/docs/PR/release pack) | ❌ link only | [mblode/agent-skills](https://github.com/mblode/agent-skills) |
 | Awesome Agent Evals (eval reference catalog) | ✅ README + PATTERNS + 146 notes | [benchflow-ai/awesome-evals](https://github.com/benchflow-ai/awesome-evals) |
 | LLMs-from-scratch (notebooks) | ✅ 66 notebooks | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) |
@@ -376,7 +380,7 @@ Or via the `ccpi` CLI per upstream README.
 
 **Use here:** Read [references/design-md/README.md](./design-md/README.md) first. Start a product with a DESIGN.md and every agent session stays visually coherent without re-explaining the brand.
 
-**Fit for this hub:** Primary bridge between **designers** and **AI-assisted development** — fills the gap between [cursor-claude-codex/skills/frontend-design/](../skills/frontend-design/) (how to build distinctive UI) and [cursor-claude-codex/skills/web-design-guidelines/](../skills/web-design-guidelines/) (how to audit UI). [impeccable](#pbakausimpeccable) `init` writes a related `DESIGN.md` + `PRODUCT.md`. Natural pair with [VoltAgent/awesome-design-md](#voltagentawesome-design-md) which is a community collection that follows this same format.
+**Fit for this hub:** Primary bridge between **designers** and **AI-assisted development** — fills the gap between [cursor-claude-codex/skills/frontend-design/](../skills/frontend-design/) (how to build distinctive UI) and [cursor-claude-codex/skills/web-design-guidelines/](../skills/web-design-guidelines/) (how to audit UI). [impeccable](#pbakausimpeccable) `init` writes a related `DESIGN.md` + `PRODUCT.md`. Natural pair with [VoltAgent/awesome-design-md](#voltagentawesome-design-md) which is a community collection that follows this same format. The agent workflows that read and write this file through Stitch live in [stitch-skills](#google-labs-codestitch-skills) (separate repo, link-only).
 
 ---
 
@@ -1312,6 +1316,86 @@ python3 install_skill.py --skill remove-ai-marks --target cursor
 Start the service with `make serve` (default `http://127.0.0.1:8765`) before `remove-ai-marks`. `clean-user-facing-text` does not need the service.
 
 **Fit for this hub:** Developers who want a local hygiene pass on their own drafts and exports. Listed in [nice-projects § Agent skills](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog) and [developers](../../docs/paths/developers.md).
+
+---
+
+## [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) *(link-only)*
+
+**License:** Apache-2.0. **~16.4k ★** (2026-12-04). Docs: [stitch.withgoogle.com/docs/mcp/setup](https://stitch.withgoogle.com/docs/mcp/setup).
+
+**What it is:** Official Google Labs **Agent Skills** library for [Stitch](https://stitch.withgoogle.com). **16** skills in three plugins:
+
+- `stitch-design` — `generate-design`, `code-to-design`, `extract-design-md`, `extract-static-html`, `manage-design-system`, `upload-to-stitch`
+- `stitch-build` — `react-components`, `react-native`, `react-vite-dashboard`, `shadcn-ui`, `remotion`
+- `stitch-utilities` — `design-md`, `enhance-prompt`, `site-md`, `stitch-loop`, `taste-design`
+
+Skills follow the Agent Skills standard (Antigravity, Claude Code, Codex, Cursor, Copilot, OpenCode). Several design skills chain (`code-to-design` calls extract + upload). They expect the **Stitch MCP server** and a `STITCH_API_KEY` in the agent MCP config (see upstream README; do not commit the key).
+
+**Vendored in this hub:** **No** (link-only). This repo is the skill/MCP workflow. The format spec is a different repository, already vendored at [references/design-md/](./design-md/) from [google-labs-code/design.md](#google-labs-codedesignmd). Overlaps the Stitch `DESIGN.md` variant inside [taste-skills](#leonxlnxtaste-skill).
+
+**Install (upstream):**
+
+```bash
+npx skills add google-labs-code/stitch-skills --skill '*' -a cursor -g
+```
+
+Or `npx plugins add google-labs-code/stitch-skills --target cursor` for the three plugin bundles. Configure Stitch MCP before the design skills will run.
+
+**Fit for this hub:** Designers and developers who already keep a `DESIGN.md` and want Stitch to generate UI, pull a design system out of code, or scaffold React / shadcn / Remotion. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [designers](../../docs/paths/designers.md), [developers](../../docs/paths/developers.md), and [product-managers](../../docs/paths/product-managers.md).
+
+---
+
+## [jakubkrehel/skills](https://github.com/jakubkrehel/skills) *(link-only)*
+
+**License:** MIT. **~13.5k ★** (2026-12-04). Site: [jakub.kr/skills](https://jakub.kr/skills). Author: Jakub Krehel ([interfaces.dev](https://interfaces.dev)).
+
+**What it is:** **16** agent skills for interface craft. Design passes: `better-typography`, `better-colors`, `better-layout`, `better-motion`, `better-ui`, `better-interface`, `better-accessibility`, `better-writing`. Workflow passes: `build-design`, `explain-interface`, `interface-review`, `state-machine`, `variant`, `afk`, `break`, `upskill`.
+
+**Vendored in this hub:** **No** (link-only). Same lane as [taste-skills](#leonxlnxtaste-skill), [emilkowalski](#emilkowalskiskills), [impeccable](#pbakausimpeccable), and [hallmark](#nutlopehallmark) — a second point of view, not a second copy.
+
+**Install (upstream):**
+
+```bash
+npx skills add jakubkrehel/skills
+```
+
+**Fit for this hub:** Typography, spacing, shadow, and microinteraction polish after a page already exists. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [oso95/scroll-world](https://github.com/oso95/scroll-world) *(link-only)*
+
+**License:** MIT. **~11.5k ★** (2026-12-04). Last push **2026-07-29**.
+
+**What it is:** One skill, `scroll-world`, that builds a scroll-scrubbed 3D landing: isometric scenes, camera flights with no cuts, a vanilla-JS scrub engine that drops into HTML, Next.js, Vue, or a Python-served page. Stills and clips come from paid CLIs (Monid / Seedance by default, Higgsfield as fallback, optional Codex `image_gen`). Upstream quotes about **$27** for a 6-scene 1080p chain (verified on their side 2026-07-25). The skill asks for a budget before it generates.
+
+**Vendored in this hub:** **No** (link-only). The useful part is the procedure plus those external CLIs and a paid balance — a static copy does not run. Nearest neighbor is [img2threejs](#img2threejsimg2threejs) (image → Three.js), which does not build a scroll-through world.
+
+**Install (upstream):**
+
+```bash
+npx skills add oso95/scroll-world
+```
+
+Claude Code: `/plugin marketplace add oso95/scroll-world` then `/plugin install scroll-world@scroll-world`.
+
+**Trust:** Runs local `ffmpeg`, Python/Pillow, and third-party generation CLIs billed to the operator. Review the skill before an unattended run.
+
+**Fit for this hub:** Cinematic landing pages, beside [emilkowalski](#emilkowalskiskills) motion skills. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) *(link-only)*
+
+**License:** MIT. **~40.6k ★** (2026-12-04).
+
+**What it is:** A **Next.js application template**, not a portable skill pack. Skill `clone-website` lives in `.agents/skills/`. With browser access, `/clone-website <url>` rebuilds that site as a Next.js app (Claude Code, Codex, Cursor, OpenCode). The tree includes `src/`, Docker, and a lockfile.
+
+**Vendored in this hub:** **No** (link-only). Same reason as [Understand-Anything](#egonex-aiunderstand-anything): the payload is an app, and it moves. Use it on sites you have the right to reproduce.
+
+**Install (upstream):** Create a repo from the GitHub template (or clone and drop `origin`), install dependencies, then in the agent run `/clone-website https://example.com`.
+
+**Fit for this hub:** Developers who want a URL turned into an editable Next.js starting point. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [developers](../../docs/paths/developers.md), and [designers](../../docs/paths/designers.md).
 
 ---
 
