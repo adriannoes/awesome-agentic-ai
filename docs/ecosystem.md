@@ -28,6 +28,7 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 
 - [blender-mcp](https://github.com/ahujasid/blender-mcp) — MCP-driven Blender
 - [img2threejs](https://github.com/img2threejs/img2threejs) — image → Three.js skill
+- [oso95/scroll-world](https://github.com/oso95/scroll-world) — MIT scroll-scrubbed 3D landing skill (paid stills/video CLIs; [nice-projects](../nice-projects/README.md#design-motion--agent-video-link-only))
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — Remotion product promos
 - [hyperframes](https://github.com/heygen-com/hyperframes) — HTML → MP4 for agents
 - [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) — AGPL-3.0 full agentic video studio (12 pipelines, Backlot storyboard; [nice-projects](../nice-projects/README.md#design-motion--agent-video-link-only))
@@ -63,6 +64,9 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 ## Design & product
 
 - [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) — MIT agent design skills (landing pages today; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Apache-2.0 Stitch MCP skills (generate UI, extract `DESIGN.md`; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) — MIT interface-craft skills (type, color, motion, review; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — MIT Next.js template that rebuilds a URL as an app (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) — Design tools and plugins
 - [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) — Beginner-friendly open-source projects
 - [awesome-cto](https://github.com/kuchin/awesome-cto) — Resources for CTOs and startup technical leadership
