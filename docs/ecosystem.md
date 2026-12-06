@@ -32,6 +32,7 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — Remotion product promos
 - [hyperframes](https://github.com/heygen-com/hyperframes) — HTML → MP4 for agents
 - [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) — AGPL-3.0 full agentic video studio (12 pipelines, Backlot storyboard; [nice-projects](../nice-projects/README.md#design-motion--agent-video-link-only))
+- [Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6) — Plan product visuals and check model constraints and price estimates before approving generation; [catalog notes](../cursor-claude-codex/references/upstream-repos-catalog.md#giky-api-visual-planner).
 - [penpot](https://github.com/penpot/penpot) — open design tool + MCP
 - [remotion](https://github.com/remotion-dev/remotion) — React video framework (agent promo workflows: prefer video-shotcraft / hyperframes)
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — code-only film styles for Claude Code
