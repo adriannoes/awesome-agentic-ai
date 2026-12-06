@@ -84,6 +84,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Beautiful Rust (idiomatic Rust) | ❌ link only | [morganlinton/BeautifulRust](https://github.com/morganlinton/BeautifulRust) |
 | Carrossel (brand social carousels) | ❌ link only | [guilhermealvestech/carrossel-skill](https://github.com/guilhermealvestech/carrossel-skill) |
 | OpenMontage (agentic video studio) | ❌ link only | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
+| Giky API Visual Planner | ❌ link only | [shisan12323/giky-api-visual-planner](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6) |
 | Elephant-Goldfish Model (EGM design) | ❌ link only | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) |
 | Open Executive (virtual exec team) | ❌ link only | [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) |
 | Vaultwarden (Bitwarden-compatible server) | ❌ link only | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) |
@@ -1235,6 +1236,18 @@ Or `claude --plugin-dir ./BeautifulRust` after clone for a one-off session. Curs
 **Fit for this hub:** Agent-driven **long-form and promo video** beside [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only), [designers path](../../docs/paths/designers.md), [developers path](../../docs/paths/developers.md), and [docs/ecosystem.md](../../docs/ecosystem.md#design-motion--agent-video).
 
 ---
+
+## Giky API Visual Planner
+
+**License:** The pinned public repository does not declare a redistribution license. Reference only. [Official website](https://gikyapi.com/).
+
+**What it is:** A Gemini CLI extension with 20 planning Skills for product images, marketing variations, short videos and storyboards. It checks the public catalog for compatible input formats, dimensions and rates, then returns a plan and an estimate for review.
+
+**Install (upstream instructions):** Review the pinned source and manifest, then use the README's `gemini extensions install https://github.com/shisan12323/giky-api-visual-planner` command. Choose a specific use case, such as a short product reveal, and provide a target aspect ratio, resolution and length. The installation and Gemini host were not run for this entry.
+
+**Trust and costs:** Catalog discovery is read-only and requires no Giky API key. The [reproducible quote example](https://github.com/agentskills/agentskills/discussions/700) matched a rate and estimated USD 0.879200 for a synthetic five-second 720p input. This is an estimate, and pricing can change. Actual generation requires separate approval, an API key and prepaid balance and is outside this planner.
+
+**Fit for this hub:** The preproduction input and price check complements the rendering and editing tools in [Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only).
 
 ## [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) *(link-only)*
 

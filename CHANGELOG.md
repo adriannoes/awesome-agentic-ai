@@ -8,6 +8,8 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+- **Catalog (link-only):** Add Giky API Visual Planner to projects to watch, upstream references, the ecosystem map and the designer path. Update the two catalog counts.
+
 - **Catalog (link-only):** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0 Stitch MCP skills), [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (MIT interface craft), [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT 3D scroll landings), [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (MIT Next.js site-rebuild template) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [designers](docs/paths/designers.md) / [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md); counts **131** nice-projects · **82** upstream catalog ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
 
 ## [1.6.2] - 2026-12-06
