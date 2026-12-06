@@ -8,8 +8,26 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
-- Link-only: **Akii SEO & AI Search Optimizer** in `nice-projects/README.md` under Agent skills. Added its upstream catalogue and ecosystem references. Recounted 123 project links and 74 upstream entries.
-- **Catalog (link-only):** [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) (Apache-2.0 virtual executive), [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) (AGPL-3.0 Bitwarden-compatible server), [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) (Apache-2.0/MIT retro launchers, own games only), [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) (MIT AI-provenance hygiene; `stealer/` not documented) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md); counts **127** nice-projects · **78** upstream catalog ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
+## [1.6.2] - 2026-12-06
+
+SEO agent-skills plugin, four link-only discovery entries, hub count realignment, and GitHub About copy refresh.
+
+### Highlights
+
+- **411** agent skills · **110** papers (11 themes) · **201** notebooks · **9** textbooks
+- **127** curated GitHub projects · **78** upstream repos (catalog) · **5,380** OpenClaw skills · **18** industry reports
+- Link-only: [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) ([#36](https://github.com/adriannoes/awesome-agentic-ai/pull/36))
+- Link-only batch: OpenExecutive, vaultwarden, rea-launcher-sdk, watermarks-remover ([#37](https://github.com/adriannoes/awesome-agentic-ai/pull/37))
+
+### Added
+
+- **Catalog (link-only):** [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — MIT Claude Code SEO/AEO/GEO plugin under Agent skills; [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [ecosystem](docs/ecosystem.md) ([#36](https://github.com/adriannoes/awesome-agentic-ai/pull/36))
+- **Catalog (link-only):** [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) (Apache-2.0 virtual executive), [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) (AGPL-3.0 Bitwarden-compatible server), [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) (Apache-2.0/MIT retro launchers, own games only), [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) (MIT AI-provenance hygiene; `stealer/` not documented) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md) ([#37](https://github.com/adriannoes/awesome-agentic-ai/pull/37))
+
+### Changed
+
+- Hub counts: curated GitHub projects **119 → 127**; upstream catalog **73 → 78** ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
+- GitHub repository description refreshed to match headline counts (411 skills, 110 papers, 127 projects)
 
 ## [1.6.1] - 2026-11-28
 
