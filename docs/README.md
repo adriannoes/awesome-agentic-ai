@@ -13,6 +13,6 @@ Supplementary navigation and reference — keeps the [main README](../README.md)
 | [paths/developers.md](paths/developers.md) | Developer quick start |
 | [paths/learners.md](paths/learners.md) | Learner quick start (foundations + agents + labml papers) |
 
-**Hub areas (cross-links):** [cursor-claude-codex/](../cursor-claude-codex/) · [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md) · [nice-projects/](../nice-projects/) · [research/labml-annotated-papers/](../research/labml-annotated-papers/) · [prompt-engineering/](../prompt-engineering/) · [papers/](../papers/) · [openclaw/](../openclaw/)
+**Hub areas:** [Cursor, Claude, and Codex](../cursor-claude-codex/README.md) · [upstream catalog](../cursor-claude-codex/references/upstream-repos-catalog.md) · [projects to watch](../nice-projects/README.md) · [annotated papers](../research/labml-annotated-papers/) · [prompt snapshots](../prompt-engineering/README.md) · [papers](../papers/README.md) · [OpenClaw](../openclaw/README.md)
 
 ← [Hub README](../README.md)

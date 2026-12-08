@@ -16,7 +16,7 @@ This repository is a **knowledge hub**, not an application. People connect an ag
 
 If a number in prose disagrees with the tree, recount from the tree (for example `find cursor-claude-codex/skills -name SKILL.md | wc -l`) and update [docs/stats.md](docs/stats.md) plus [README.md](README.md).
 
-**Snapshot (2026-12-28):** 411 agent skills · 110 papers (11 themes) · 201 notebooks · 9 textbooks · 18 industry reports · 132 curated GitHub projects · 14 prompt snapshots · 21 n8n templates · 8 slash commands · 21 coding rules · 42 upstream rows (Credits) · 82 upstream repos (catalog) · 36 OpenClaw agents · 5,380 OpenClaw skills (index snapshot).
+**Counts:** [docs/stats.md](docs/stats.md) is the verified list. This file repeats only the pair agents mix up: **411** skills for Cursor, Claude, and Codex, and **5,380** OpenClaw skills in the index snapshot.
 
 ## Use a skill
 
@@ -39,20 +39,20 @@ Match the request to a folder. Prefer the local file over a web summary when a P
 
 | Intent | Start |
 |--------|--------|
-| Research papers | [papers/README.md](papers/README.md) — theme folders underneath |
-| Open models, open-source AI, Nathan Lambert's reading list | [papers/open-models/](papers/open-models/) (PDFs + link-only essays) |
-| Frontier model reports (Kimi, DeepSeek, LLaMA, …) | [papers/models-and-training/](papers/models-and-training/) |
+| Research papers (theme folders are on that page) | [papers/README.md](papers/README.md) |
+| Open models, open-source AI, Nathan Lambert's reading list | [papers/open-models/](papers/open-models/) |
+| Frontier model reports (Kimi, DeepSeek, LLaMA) | [papers/models-and-training/](papers/models-and-training/) |
 | Agents, harnesses, skills, evals of code | [papers/agents-and-engineering/](papers/agents-and-engineering/) |
 | Textbooks | [learning/README.md](learning/README.md) |
-| Notebooks (from-scratch LLMs, alignment, Karpathy) | [research/README.md](research/README.md) · [docs/paths/learners.md](docs/paths/learners.md) |
-| Annotated paper implementations (PyTorch, link-only) | [research/labml-annotated-papers/](research/labml-annotated-papers/) · [nn.labml.ai](https://nn.labml.ai) |
-| Tech OA / interview questions (link-only) | [research/tech-oa-interview-questions/](research/tech-oa-interview-questions/) · [perixtar/Tech-OA-Interview-Questions](https://github.com/perixtar/Tech-OA-Interview-Questions) |
+| Notebooks (from-scratch LLMs, alignment, Karpathy) | [research/README.md](research/README.md) |
+| Annotated paper implementations (PyTorch, link-only) | [research/labml-annotated-papers/](research/labml-annotated-papers/) |
+| Tech OA / interview questions (link-only) | [research/tech-oa-interview-questions/](research/tech-oa-interview-questions/) |
 | Industry reports | [reports/README.md](reports/README.md) |
-| System-prompt snapshots | [prompt-engineering/README.md](prompt-engineering/README.md) — plus link-only Opus 5.5 motion prompt gallery in [nice-projects](nice-projects/README.md#prompts--resources) |
+| System-prompt snapshots | [prompt-engineering/README.md](prompt-engineering/README.md) |
 | Evals | [cursor-claude-codex/references/awesome-evals/](cursor-claude-codex/references/awesome-evals/) |
-| Projects to watch | [nice-projects/README.md](nice-projects/README.md) — **links only** (incl. [design/motion/video](nice-projects/README.md#design-motion--agent-video-link-only), [Grok Bot](nice-projects/README.md#cursor--grok-bot-xai-cloud-agents), [OpenCode](nice-projects/README.md#opencode-ecosystem-terminal-coding-agent), security RE) |
+| Projects to watch (links only) | [nice-projects/README.md](nice-projects/README.md) |
 | External awesome lists | [docs/ecosystem.md](docs/ecosystem.md) |
-| OpenClaw agents and skill index | [openclaw/README.md](openclaw/README.md) — snapshot, separate from Cursor/Claude/Codex skills |
+| OpenClaw agents and skill index (separate catalog) | [openclaw/README.md](openclaw/README.md) |
 | n8n workflows | [n8n-templates/](n8n-templates/) |
 
 When you summarize a paper, name the local PDF path and the arXiv id from [papers/README.md](papers/README.md). Do not paste long excerpts from textbooks or papers.
@@ -61,15 +61,15 @@ When you summarize a paper, name the local PDF path and the arXiv id from [paper
 
 - Write docs, READMEs, and changelog entries in **English**.
 - Commit only when the user asks. Use [Conventional Commits](https://www.conventionalcommits.org/). One functional change per commit.
-- After adding a paper, skill, or catalog entry: update the area README, cross-links, [docs/stats.md](docs/stats.md), the counts in [README.md](README.md), and [CHANGELOG.md](CHANGELOG.md) under `[Unreleased]`.
-- **Cross-doc checklist** (link-only or upstream catalog entry — do all that apply in one batch):
-  1. [cursor-claude-codex/references/upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md) — summary table row + `##` section (install, license, fit, overlaps).
-  2. [nice-projects/README.md](nice-projects/README.md) — bullet in the right section + intro project count.
-  3. [cursor-claude-codex/references/README.md](cursor-claude-codex/references/README.md) — mention in the catalog blurb when it is a headline upstream.
-  4. [docs/ecosystem.md](docs/ecosystem.md) — external-list cross-link when the repo is an awesome list or community index; otherwise the themed subsection that fits (design, security, languages, …).
-  5. [docs/paths/](docs/paths/) — persona quick starts when the entry matches PM / designer / developer / learner workflows.
-  6. Counts: [docs/stats.md](docs/stats.md) (`Last verified` date), [README.md](README.md), [AGENTS.md](AGENTS.md) snapshot, [docs/about.md](docs/about.md), [cursor-claude-codex/README.md](cursor-claude-codex/README.md) if it states the nice-projects total.
-  7. [CHANGELOG.md](CHANGELOG.md) `[Unreleased]` — one line listing primary paths touched.
+- After adding a paper, skill, or catalog entry, update the README of that area, [docs/stats.md](docs/stats.md) (`Last verified` date), the headline counts in [README.md](README.md), and [CHANGELOG.md](CHANGELOG.md) under `[Unreleased]`.
+- Update the two skill totals in this file when **411** or **5,380** changes. Update the scale line in [docs/about.md](docs/about.md) when a headline count changes.
+- **Update these only when the entry belongs there:**
+  1. [cursor-claude-codex/references/upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md) when it is an upstream repo: summary table row and a `##` section (install, license, fit, overlaps).
+  2. [nice-projects/README.md](nice-projects/README.md) when it is a project to watch: bullet in the right section and the intro project count.
+  3. [docs/ecosystem.md](docs/ecosystem.md) when it is an external list or community index, or when a themed subsection on that page is the right home (design, security, languages).
+  4. [docs/paths/](docs/paths/) when the entry matches a PM, designer, developer, or learner workflow.
+- Do not append repository names to the blurb in [cursor-claude-codex/references/README.md](cursor-claude-codex/references/README.md). The catalog file is the list.
+- Do not put the nice-projects total on [cursor-claude-codex/README.md](cursor-claude-codex/README.md).
 - Do not commit secrets, tokens, or credentials.
 - A new GitHub release is for a significant content batch (new theme, or on the order of 10–15 papers), not for a typo. Versioning and release steps are described in [CHANGELOG.md](CHANGELOG.md) and the release notes of prior tags (`v1.x.x`).
 

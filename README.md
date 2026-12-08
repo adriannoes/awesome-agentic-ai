@@ -23,11 +23,11 @@ Whether you're a PM who wants to prototype faster, a Designer who wants to under
 
 Open this repository as the workspace. The agent reads [AGENTS.md](AGENTS.md) (Claude Code follows [CLAUDE.md](CLAUDE.md), which points there) and can:
 
-- **Apply skills** already on disk under [cursor-claude-codex/skills/](cursor-claude-codex/skills/) — 411 `SKILL.md` packages for Cursor, Claude Code, and Codex. Read the skill file before using it; the index is [skills/README.md](cursor-claude-codex/skills/README.md).
-- **Study local materials** — 110 papers in 11 themes, 9 textbooks, 201 notebooks, 18 industry reports, and prompt snapshots — instead of searching the web for copies.
-- **Follow curated links** — [132 projects](nice-projects/README.md) (skills ecosystems, [design/motion/video](nice-projects/README.md#design-motion--agent-video-link-only), MCP, security RE), [labml paper code](research/labml-annotated-papers/), OpenClaw indexes, and external lists ([ecosystem.md](docs/ecosystem.md), [Nathan Lambert's open-models](papers/open-models/README.md)) without treating those URLs as vendored code.
+- **Apply skills** already on disk in the [skills folder](cursor-claude-codex/skills/). There are 411 `SKILL.md` packages for Cursor, Claude Code, and Codex. Read the skill file before using it. The index is [skills/README.md](cursor-claude-codex/skills/README.md).
+- **Study local materials.** There are 110 papers in 11 themes, 9 textbooks, 201 notebooks, 18 industry reports, and prompt snapshots. Use those files instead of searching the web for copies.
+- **Follow curated links.** Start with [132 projects to watch](nice-projects/README.md) and the lists in [docs/ecosystem.md](docs/ecosystem.md). Do not treat those URLs as code in this clone.
 
-Copy a skill into another project only when you want it outside this hub. Paths for Cursor, Claude Code, and Codex are in [cursor-claude-codex/README.md](cursor-claude-codex/README.md).
+Copy a skill into another project only when you want it outside this hub. Platform paths are in [Cursor, Claude, and Codex](cursor-claude-codex/README.md).
 
 ## Quick start
 
@@ -66,6 +66,4 @@ MIT — see [LICENSE](LICENSE).
 
 Audience, positioning, and maintainer: [docs/about.md](docs/about.md).
 
----
-
-**Ready to level up?** Connect an agent via [AGENTS.md](AGENTS.md), pick a path above, or dive into [cursor-claude-codex/](cursor-claude-codex/), [papers/](papers/), [research/](research/), or [nice-projects/](nice-projects/).
+Connect an agent from [AGENTS.md](AGENTS.md), pick a path above, or open [Cursor](cursor-claude-codex/README.md#cursor), [Claude Code](cursor-claude-codex/README.md#claude-code), and [Codex](cursor-claude-codex/README.md#codex), the [papers](papers/README.md), the [notebooks](research/README.md), or the [projects to watch](nice-projects/README.md).

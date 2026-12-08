@@ -2,8 +2,6 @@
 
 Organized rules, skills, and tools for AI-assisted software development across **Cursor**, **Claude Code**, and **Codex**.
 
-> **Renamed (2026-06):** this folder was `cursor-and-claude/`. Update local symlinks: `ln -sfn cursor-claude-codex/commands .cursor/commands`.
-
 ## Directory Structure
 
 ```
@@ -18,35 +16,50 @@ cursor-claude-codex/
 └── references/         # Agentic patterns, upstream catalog
 ```
 
+## Start here
+
+| Section | What you open |
+|---------|----------------|
+| [Skills](#skills) | Agent packages. Full index: [skills/README.md](./skills/README.md). |
+| [Rules and commands](#rules-and-commands) | Slash commands, coding rules, product notes, security notes, and small CLIs. |
+| [References](#references) | Patterns and the upstream catalog. |
+
 ## Platform quick start
 
-| Platform | Skills | Rules / context | Commands & tools |
-|----------|--------|-----------------|------------------|
-| **Cursor** | Link or copy from [skills/](./skills/) | `.cursor/rules/` or rule files | [commands/](./commands/) — type `/` in chat |
-| **Claude Code** | `~/.claude/skills/` or project skills | `CLAUDE.md` + [hooks](./best-practices/hooks-guide.md) | — |
-| **Codex** | `~/.agents/skills/` | `AGENTS.md` in project | [codex-profiles](./tools/codex-profiles/) for multi-account `CODEX_HOME` |
+### Cursor
 
-Skills written for Claude Code often work on Codex with minimal changes. When a skill references `Task`, `TodoWrite`, or `Skill` tools, see [skills/using-superpowers/references/codex-tools.md](./skills/using-superpowers/references/codex-tools.md).
+Link or copy skills from [skills/](./skills/). Put rules in `.cursor/rules/` or in rule files. Slash commands are in [commands/](./commands/). Type `/` in chat.
 
-**This hub:** open the repo and start at the root [AGENTS.md](../AGENTS.md). Claude Code reads [CLAUDE.md](../CLAUDE.md), which points there. Nested `AGENTS.md` files inside skill packages apply only to that package.
+### Claude Code
 
-**Project overview:** [main README](../README.md) · [OpenClaw ecosystem](../openclaw/README.md) (local) · [nice-projects](../nice-projects/README.md) (**132** link-only) · [design/motion/video](../nice-projects/README.md#design-motion--agent-video-link-only) · [labml papers](../research/labml-annotated-papers/) · [Grok Bot](../nice-projects/README.md#cursor--grok-bot-xai-cloud-agents) (xAI + Cursor cloud)
+Put skills in `~/.claude/skills/` or in the project. Context is `CLAUDE.md` plus [hooks](./best-practices/hooks-guide.md).
 
-## Categories
+### Codex
 
-### 🎯 [Skills](./skills/)
-Workflow, quality, E2E, security testing, React/Next.js, and meta skills shared across agents.
+Put skills in `~/.agents/skills/`. Context is `AGENTS.md` in the project. Use [codex-profiles](./tools/codex-profiles/) for a separate `CODEX_HOME` per account.
+
+Skills written for Claude Code often work on Codex with small changes. When a skill names the `Task`, `TodoWrite`, or `Skill` tools, read [skills/using-superpowers/references/codex-tools.md](./skills/using-superpowers/references/codex-tools.md).
+
+**This hub:** open the repo and start at the root [AGENTS.md](../AGENTS.md). Claude Code reads [CLAUDE.md](../CLAUDE.md), which points there. A nested `AGENTS.md` inside a skill package applies only to that package.
+
+## Skills
+
+Workflow, quality, end-to-end testing, security testing, React/Next.js, and meta skills shared across agents.
 
 **See**: [Skills README](./skills/README.md)
 
-### 🛠 [Tools](./tools/)
+## Rules and commands
+
+### Tools
+
 Developer utilities (not agent skills):
 
 - **[agent-qa](https://github.com/vostride/agent-qa)** — self-improving QA agent with CLI, MCP, and skills for natural-language web and mobile tests
 - **[codex-profiles](./tools/codex-profiles/)** — isolated Codex CLI/Desktop profiles per account ([Ducksss/codex-profiles](https://github.com/Ducksss/codex-profiles))
 
-### ⚡ [Commands](./commands/)
-**Cursor only.** Slash commands — copy to `.cursor/commands/` or symlink:
+### Commands
+
+**Cursor only.** Copy slash commands to `.cursor/commands/`, or symlink them:
 
 ```bash
 ln -sfn cursor-claude-codex/commands .cursor/commands
@@ -54,24 +67,30 @@ ln -sfn cursor-claude-codex/commands .cursor/commands
 
 **See**: [Commands README](./commands/README.md)
 
-### 📋 [Product Management](./product-management/)
-Spec-driven development — [README](./product-management/README.md)
+### Product management
 
-### 💻 [Coding](./coding/)
-Language and framework-specific rules.
+Spec-driven development. Start at the [product management README](./product-management/README.md).
 
-### ✨ [Best Practices](./best-practices/)
-Agent clean code, Karpathy guidelines, MCP, hooks, accessibility.
+### Coding
 
-### 🔒 [Security](./security/)
-Secure development practices:
+Language and framework rules live in [coding/](./coding/).
+
+### Best practices
+
+Agent clean code, Karpathy guidelines, MCP, hooks, and accessibility live in [best-practices/](./best-practices/).
+
+### Security
+
+Secure development practices live in [security/](./security/):
+
 - **Audit:** anthropic-security-audit.md (Official Anthropic Prompt)
 - Universal security principles (always applied)
 - Language-specific security (Python, C/C++)
 - Technology-specific security (SQL, MCP)
 
-### 📚 [References](./references/)
-[agentic-patterns.md](./references/agentic-patterns.md) · [upstream-repos-catalog.md](./references/upstream-repos-catalog.md)
+## References
+
+[agentic-patterns.md](./references/agentic-patterns.md) and [upstream-repos-catalog.md](./references/upstream-repos-catalog.md).
 
 ## Usage
 
@@ -138,6 +157,3 @@ Content integrated from the following repositories (adapted for our use, no runt
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | [skills/impeccable/](./skills/impeccable/) — frontend craft commands + anti-pattern detector (sparse copy) |
 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Apache-2.0 | [skills/modern-web-guidance/](./skills/modern-web-guidance/) (guides corpus) + [skills/chrome-extensions/](./skills/chrome-extensions/) — from distribution [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) @ `4dd9683` |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | MIT | [skills/book-to-skill/](./skills/book-to-skill/) — document→skill converter + Python extractors @ `e7bb659` (v1.4.0) |
-
-**411** agent skills total — full index: [skills/README.md](./skills/README.md).  
-Additional upstream projects (link-only + OpenClaw snapshots): [upstream-repos-catalog.md](./references/upstream-repos-catalog.md) · [nice-projects/README.md](../nice-projects/README.md).
