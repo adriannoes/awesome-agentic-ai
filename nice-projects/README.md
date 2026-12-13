@@ -25,6 +25,7 @@ A curated collection of **131** interesting open-source projects worth exploring
 
 ### MCP & agent integrations
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MIT curated catalog (~93k ★) of Model Context Protocol servers (filesystem, databases, SaaS APIs, browsers, …). Pairs with MCP papers in [papers/agents-and-engineering/](../papers/agents-and-engineering/) (e.g. *MCP Server Architecture Patterns*), the MCP chapter in [*Hitchhiker's Guide to Agentic AI*](../learning/Hitchhikers_Guide_to_Agentic_AI.pdf), and [agents-course](https://github.com/huggingface/agents-course) (MCP unit).
+- **[Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters)** - MIT open-source multi-framework MCP and x402 USDC micropayment adapters with two live Streamable HTTP MCP servers (`https://holosol.xyz/mcp` for Solana and 13 EVM JSON-RPC; `https://ftl.holosol.xyz/mcp` for 78 Solana DeFi endpoints; Official MCP Registry `xyz.holosol/superrpc` and `xyz.holosol/ftl-composer`). Zero accounts or API keys.
 
 ### Security research & reversing (link-only)
 
