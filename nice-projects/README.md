@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **131** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **132** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -25,6 +25,7 @@ A curated collection of **131** interesting open-source projects worth exploring
 
 ### MCP & agent integrations
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MIT curated catalog (~93k ★) of Model Context Protocol servers (filesystem, databases, SaaS APIs, browsers, …). Pairs with MCP papers in [papers/agents-and-engineering/](../papers/agents-and-engineering/) (e.g. *MCP Server Architecture Patterns*), the MCP chapter in [*Hitchhiker's Guide to Agentic AI*](../learning/Hitchhikers_Guide_to_Agentic_AI.pdf), and [agents-course](https://github.com/huggingface/agents-course) (MCP unit).
+- **[healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)** — CC-BY-4.0 open 8-language health directory (+ 7 reference gateways; 961 A–Z topics) with 5 `SKILL.md` clinical/nutrition skills, 16 browser-private WHO Asia-Pacific calculators, and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`). Link-only; install via `npx skills add healthvietnam/healthvietnam.com`.
 
 ### Security research & reversing (link-only)
 
