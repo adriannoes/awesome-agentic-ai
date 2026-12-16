@@ -89,6 +89,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Vaultwarden (Bitwarden-compatible server) | ❌ link only | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) |
 | rea-launcher-sdk (retro launchers) | ❌ link only | [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) |
 | watermarks-remover (AI provenance hygiene) | ❌ link only | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) |
+| AION (time-series research harness) | ❌ link only | [ztxtech/aion](https://github.com/ztxtech/aion) |
 
 ---
 
@@ -1396,6 +1397,26 @@ Claude Code: `/plugin marketplace add oso95/scroll-world` then `/plugin install 
 **Install (upstream):** Create a repo from the GitHub template (or clone and drop `origin`), install dependencies, then in the agent run `/clone-website https://example.com`.
 
 **Fit for this hub:** Developers who want a URL turned into an editable Next.js starting point. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [developers](../../docs/paths/developers.md), and [designers](../../docs/paths/designers.md).
+
+---
+
+## [ztxtech/aion](https://github.com/ztxtech/aion) *(link-only)*
+
+**License:** MIT. **14 ★** (2026-12-16). Repository default branch: `Orca`.
+
+**What it is:** A Node.js time-series research harness for host agents. Magpie registers the project hooks, the host selects research checks, and Orca runs workers plus independent `ts-critic` / `c-critic` reviewers. It includes deterministic checks for forecast evaluation such as matched-sample coverage and fixed-origin replay.
+
+**Vendored in this hub:** **No** (link-only). It is a runtime/CLI package rather than a skill pack; the optional standalone forecast-audit skill lives in the same repository.
+
+**Install (upstream):**
+
+```bash
+npx @ztxtech/aion init
+```
+
+Requires Node.js 20+; the full worker and review flow uses Magpie project hooks and Orca. Docs: [docs/HOST.md](https://github.com/ztxtech/aion/blob/Orca/docs/HOST.md).
+
+**Fit for this hub:** Researchers and developers who want evidence checks and worker orchestration for time-series forecasting experiments. Listed in [nice-projects](../../nice-projects/README.md#research-workspaces) and [developers](../../docs/paths/developers.md).
 
 ---
 

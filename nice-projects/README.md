@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **131** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **132** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -161,6 +161,7 @@ Always-on **Grok Bot** teammates (xAI + Cursor, beta 2026-08-11): each bot share
 ### Research workspaces
 
 - **[Dr. Claw](https://github.com/OpenLAIR/dr-claw)** — GPL-3.0/AGPL-3.0 open-source research workspace (~1.2k ★): survey, ideation, experiments, paper writing, and artifact delivery; model-agnostic (Claude Code, Codex, Gemini CLI, OpenRouter); OpenClaw integration. Same [OpenLAIR](https://github.com/OpenLAIR) ecosystem as the [OpenSkill](https://arxiv.org/abs/2606.06741) paper in [papers/agents-and-engineering/](../papers/agents-and-engineering/). ⚠️ Desktop agent with file/shell access — link-only.
+- **[AION](https://github.com/ztxtech/aion)** — MIT time-series research harness (~14 ★, 2026-12-16): project hooks in Magpie, worker dispatch and independent review through Orca, and deterministic forecast checks for matched samples, coverage, and fixed-origin replay. Node.js 20+; install with `npx @ztxtech/aion init`. Link-only. Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#ztxtechaion-link-only).
 
 ### Agent Frameworks
 - **[AutoAgent](https://github.com/HKUDS/AutoAgent)** - "AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework"
