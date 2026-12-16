@@ -21,6 +21,7 @@ Curated third-party indexes that complement this hub. For repos we star, fork, o
 - [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) — Apache-2.0 virtual executive team (approvals, MCP; also in [nice-projects](../nice-projects/README.md#agent-platforms))
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) — MIT skill that strips AI provenance marks from content you own (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) — AGPL-3.0 self-hosted Bitwarden-compatible server (also in [nice-projects](../nice-projects/README.md#development--productivity))
+- [ztxtech/aion](https://github.com/ztxtech/aion) — MIT time-series research harness with Magpie hooks, Orca workers, and forecast-evidence checks (also in [nice-projects](../nice-projects/README.md#research-workspaces) and [upstream catalog](../cursor-claude-codex/references/upstream-repos-catalog.md#ztxtechaion-link-only))
 
 ## Design, motion & agent video
 
