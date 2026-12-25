@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **131** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **132** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -54,6 +54,7 @@ A curated collection of **131** interesting open-source projects worth exploring
 - **[awesome-copilot](https://github.com/github/awesome-copilot)** - Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.
 - **[product-manager-prompts](https://github.com/deanpeters/product-manager-prompts)** - A repository of Generative AI prompts for product managers using agents such as ChatGPT, Claude, & Gemini
 - **[claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)** - All parts of Claude Code's system prompt, 20 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact, statusline, magic docs, WebFetch, Bash cmd, security)
+- **[Vektor Agent Kits](https://github.com/rodrix91/rodrix-agent-kits)** — MIT-licensed library of free, bilingual (English/Spanish) configuration files for AI coding agents: Cursor rules (`.mdc`), `CLAUDE.md` and `AGENTS.md` templates, with each kit checked against the official docs. Live site: [rodrix91.github.io/rodrix-agent-kits](https://rodrix91.github.io/rodrix-agent-kits/).
 - **Not listed:** [LING71671/Open-ClaudeCode](https://github.com/LING71671/Open-ClaudeCode) — unofficial archive of **proprietary** Claude Code ~v2.1.88 from historical npm source maps (bundled `cli.js`, reconstructed TS, desktop/proxy layers). **Hub policy: do not promote** — use [Claude Code docs](https://code.claude.com/docs/en/overview), `npm install -g @anthropic-ai/claude-code`, and [anthropics/claude-code](https://github.com/anthropics/claude-code) instead. Assessment only: [upstream-repos-catalog.md § Open-ClaudeCode](../cursor-claude-codex/references/upstream-repos-catalog.md#ling71671open-claudecode-not-listed).
 
 ### Agent skills, UI specs & Claude ecosystem (hub catalog)
