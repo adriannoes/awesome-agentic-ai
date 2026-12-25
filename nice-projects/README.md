@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **131** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **132** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -116,6 +116,7 @@ Structured notes (folder layout, install commands, how each fits our hub) live i
 - **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** — Apache-2.0 official code (~97k ★) for *Build a Large Language Model (From Scratch)* by Sebastian Raschka: 66 PyTorch notebooks implementing a ChatGPT-like LLM end-to-end (attention → GPT → pretrain → finetune → LoRA). Vendored at [research/llms-from-scratch/](../research/llms-from-scratch/); pairs with [research/reasoning-from-scratch/](../research/reasoning-from-scratch/) and the architecture overview in [llm-architecture-gallery](https://github.com/rasbt/llm-architecture-gallery) (Research & Papers above).
 - **[huggingface/smol-course](https://github.com/huggingface/smol-course)** — Apache-2.0 Hugging Face course (~6.6k ★) on aligning small LLMs that runs locally: instruction tuning, DPO/ORPO, LoRA/PEFT, evaluation, vision-language models, synthetic data, inference, agents. English-only subset vendored at [research/smol-course/](../research/smol-course/).
 - **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** — MIT official OpenAI API cookbook (~74k ★). Link-only here; the `examples/evaluation/` slice (RAG eval with LlamaIndex, OpenAI Evals getting-started) is pointed to from [cursor-claude-codex/references/awesome-evals/](../cursor-claude-codex/references/awesome-evals/) as the hands-on practice companion to the eval reference catalog.
+- **[Agent Rules Studio](https://github.com/mokean/agent-rules-studio)** — MIT in-browser auditor and converter for AGENTS.md, CLAUDE.md, Cursor `.mdc` and Copilot instruction files: 0–100 score with line-level fixes, plus drift and conflict checks across files (free audit and conversion, optional paid Pro). Link-only.
 
 ### Design, motion & agent video (link-only)
 
