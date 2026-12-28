@@ -16,7 +16,7 @@ This repository is a **knowledge hub**, not an application. People connect an ag
 
 If a number in prose disagrees with the tree, recount from the tree (for example `find cursor-claude-codex/skills -name SKILL.md | wc -l`) and update [docs/stats.md](docs/stats.md) plus [README.md](README.md).
 
-**Counts:** [docs/stats.md](docs/stats.md) is the verified list. This file repeats only the pair agents mix up: **411** skills for Cursor, Claude, and Codex, and **5,380** OpenClaw skills in the index snapshot.
+**Counts:** [docs/stats.md](docs/stats.md) is the verified list. This file repeats only the pair agents mix up: **412** skills for Cursor, Claude, and Codex, and **5,380** OpenClaw skills in the index snapshot.
 
 ## Use a skill
 
@@ -62,7 +62,7 @@ When you summarize a paper, name the local PDF path and the arXiv id from [paper
 - Write docs, READMEs, and changelog entries in **English**.
 - Commit only when the user asks. Use [Conventional Commits](https://www.conventionalcommits.org/). One functional change per commit.
 - After adding a paper, skill, or catalog entry, update the README of that area, [docs/stats.md](docs/stats.md) (`Last verified` date), the headline counts in [README.md](README.md), and [CHANGELOG.md](CHANGELOG.md) under `[Unreleased]`.
-- Update the two skill totals in this file when **411** or **5,380** changes. Update the scale line in [docs/about.md](docs/about.md) when a headline count changes.
+- Update the two skill totals in this file when **412** or **5,380** changes. Update the scale line in [docs/about.md](docs/about.md) when a headline count changes.
 - **Update these only when the entry belongs there:**
   1. [cursor-claude-codex/references/upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md) when it is an upstream repo: summary table row and a `##` section (install, license, fit, overlaps).
   2. [nice-projects/README.md](nice-projects/README.md) when it is a project to watch: bullet in the right section and the intro project count.
@@ -78,4 +78,4 @@ When you summarize a paper, name the local PDF path and the arXiv id from [paper
 - Treat [nice-projects/](nice-projects/) or [docs/ecosystem.md](docs/ecosystem.md) as code that lives in this clone.
 - Restyle or “clean up” third-party `SKILL.md` trees (OpenClaw index, cybersecurity skills, notebooks) unless that was the task.
 - Invent counts, star counts, or arXiv ids.
-- Confuse the **411** Cursor / Claude / Codex skills with the **5,380** OpenClaw skills. They are different catalogs.
+- Confuse the **412** Cursor / Claude / Codex skills with the **5,380** OpenClaw skills. They are different catalogs.
