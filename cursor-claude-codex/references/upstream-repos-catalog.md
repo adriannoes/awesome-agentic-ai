@@ -89,6 +89,16 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Vaultwarden (Bitwarden-compatible server) | ❌ link only | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) |
 | rea-launcher-sdk (retro launchers) | ❌ link only | [akitaonrails/rea-launcher-sdk](https://github.com/akitaonrails/rea-launcher-sdk) |
 | watermarks-remover (AI provenance hygiene) | ❌ link only | [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) |
+| hire-your-mck (sourced consulting decks) | ❌ link only | [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) |
+| unslop-anything (AI-looking UI detector) | ✅ 1 skill | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) |
+| Remotion Agent Skills | ❌ link only | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
+| Manim (math animations) | ❌ link only | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) |
+| Motion Canvas (code motion graphics) | ❌ link only | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) |
+| Anthropic Agent Skills (official) | ❌ link only | [anthropics/skills](https://github.com/anthropics/skills) |
+| React Bits (animated components) | ❌ link only | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
+| Theatre.js (motion editor) | ❌ link only | [theatre-js/theatre](https://github.com/theatre-js/theatre) |
+| Paper Shaders (canvas shaders) | ❌ link only | [paper-design/shaders](https://github.com/paper-design/shaders) |
+| Dataviz skills (charts) | ❌ link only | [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) |
 
 ---
 
@@ -1100,9 +1110,9 @@ git clone --depth 1 https://github.com/perixtar/Tech-OA-Interview-Questions.git
 
 **License:** Remotion license (see upstream `LICENSE`). **~67k ★.** React framework for programmatic video.
 
-**What it is:** Core **Remotion** monorepo. `.agents/skills/` are primarily for **maintaining Remotion**, not end-user promo workflows.
+**What it is:** Core **Remotion** monorepo. End-user agent skills live in a separate repo, [remotion-dev/skills](#remotion-devskills).
 
-**Vendored in this hub:** **No.** For agent-driven promos, start with [video-shotcraft](#vincentwei1021video-shotcraft) or [hyperframes](#heygen-comhyperframes).
+**Vendored in this hub:** **No.** For agent-driven promos, start with [remotion-dev/skills](#remotion-devskills), [video-shotcraft](#vincentwei1021video-shotcraft), or [hyperframes](#heygen-comhyperframes).
 
 ---
 
@@ -1396,6 +1406,170 @@ Claude Code: `/plugin marketplace add oso95/scroll-world` then `/plugin install 
 **Install (upstream):** Create a repo from the GitHub template (or clone and drop `origin`), install dependencies, then in the agent run `/clone-website https://example.com`.
 
 **Fit for this hub:** Developers who want a URL turned into an editable Next.js starting point. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [developers](../../docs/paths/developers.md), and [designers](../../docs/paths/designers.md).
+
+---
+
+## [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) *(link-only)*
+
+**License:** MIT. **~775 ★** (2026-12-10). Not affiliated with McKinsey & Company (upstream disclaimer).
+
+**What it is:** A Claude skill that turns a decision or a research pack into a consulting-style deck: one governing thought, an action title on every slide, native editable PowerPoint charts, and a separate Excel workbook that sources every number (value, URL, excerpt, and a live formula for calculated figures). Five modes: compile/restyle, full deck, deep deck (30–60 slides), storyline-only ghost deck, and single slide. The storyline is approved before data work. Missing numbers stay as "?" instead of invented figures. First run installs `python-pptx`, `openpyxl`, `jsonschema`, and `pillow`.
+
+**Vendored in this hub:** **No** (link-only). The tree includes a renderer, templates, and checker, and it moves. Native PPTX from documents already lives in [ppt-master](#hugohe3ppt-master); HTML 16:9 decks live in [frontend-slides](#zarazhangruifrontend-slides). This one is the sourced storyline workflow.
+
+**Install (upstream):**
+
+```bash
+npx skills add brianlee0113/hire-your-mck
+```
+
+Claude Code: `claude plugin install hire-your-mck --marketplace brianlee0113/hire-your-mck`. Built and tested on Claude; Cursor and Codex can read the Agent Skill.
+
+**Fit for this hub:** Product managers and founders who need a decision deck with a receipt for every number. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [product-managers](../../docs/paths/product-managers.md), and [developers](../../docs/paths/developers.md).
+
+---
+
+## [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+
+**License:** MIT. **~4.2k ★** (2026-12-16). npm: [unslop-anything](https://www.npmjs.com/package/unslop-anything).
+
+**What it is:** One agent skill, `unslop-anything`, that reviews and fixes UI that looks generated, on mobile (SwiftUI, Compose, React Native, Flutter, and others) and on the web (React, Vue, Svelte, HTML, Tailwind, shadcn). Modes: `review` (score out of 24, no edits), `treat` (fix and verify), `style` (Material, iOS, monochrome, editorial, brand color kept), `scan`, and `follow-up`. The detector has **57** rules and runs with no model and no network. Findings cite a file and a line. The skill asks before a large change and leaves a healthy screen alone.
+
+**Vendored in this hub (as of 2026-12-16):** [skills/unslop-anything/](../skills/unslop-anything/) @ `645fc98` — `SKILL.md`, `reference/`, and `scripts/` (the detector). Omitted: npm CLI, plugin wrappers, the app-review study, docs site, and tests. Same lane as [impeccable](#pbakausimpeccable) and [taste-skills](#leonxlnxtaste-skill), with native mobile plus a code detector. The vendored pstack skill named `unslop` rewrites prose. This one rewrites interface code.
+
+**Install (upstream):**
+
+```bash
+npx skills add erkamyaman/unslop-anything
+```
+
+Or `npx unslop-anything` (Node 18+), which installs into the agents it finds, including Cursor at `~/.agents/skills/unslop-anything`.
+
+**Fit for this hub:** Designers and developers cleaning an app that already runs. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [designers](../../docs/paths/designers.md), and [developers](../../docs/paths/developers.md).
+
+---
+
+## [remotion-dev/skills](https://github.com/remotion-dev/skills) *(link-only)*
+
+**License:** No SPDX license file on the GitHub repo (2026-12-16). **~9.6k ★.** Docs: [remotion.dev/docs/agents/skills](https://www.remotion.dev/docs/agents/skills).
+
+**What it is:** Official **Agent Skills** for making videos in Remotion. **14** skills. `remotion-best-practices` covers the rest. The ones to start with are `remotion-create` and `remotion-render`. The others cover markup, captions, maps, the Studio, multimedia, and upgrades. Claude Code, Codex, Cursor, and other agents that read `SKILL.md`.
+
+**Vendored in this hub:** **No** (link-only). The tree nests every skill under `remotion-best-practices/` and ships no SPDX license file. The framework itself is already listed at [remotion-dev/remotion](#remotion-devremotion). Agent promos can also start from [video-shotcraft](#vincentwei1021video-shotcraft) or [hyperframes](#heygen-comhyperframes).
+
+**Install (upstream):**
+
+```bash
+npx skills add remotion-dev/skills
+```
+
+Inside a Remotion project: `npx remotion skills add`.
+
+**Fit for this hub:** Developers and designers rendering a video from code. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [ManimCommunity/manim](https://github.com/ManimCommunity/manim) *(link-only)*
+
+**License:** MIT. **~44.3k ★** (2026-12-16).
+
+**What it is:** Community Python framework for mathematical animations and explainers (scenes, equations, camera moves). Agents use it to render lesson videos. It is a library, not an Agent Skill pack.
+
+**Vendored in this hub:** **No** (link-only). The package is a full renderer. It sits next to [remotion-dev/skills](#remotion-devskills) (React video) and [motion-canvas](#motion-canvasmotion-canvas) (TypeScript motion graphics).
+
+**Install (upstream):** `pip install manim`, then follow the upstream quickstart.
+
+**Fit for this hub:** Explainers and lesson videos. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) *(link-only)*
+
+**License:** MIT. **~21.2k ★** (2026-12-16).
+
+**What it is:** TypeScript framework for code-driven motion graphics: a scene described in code, previewed in a player, rendered to video. Not an Agent Skill pack.
+
+**Vendored in this hub:** **No** (link-only). Full framework. Pairs with [remotion-dev/skills](#remotion-devskills) and [Manim](#manimcommunitymanim).
+
+**Install (upstream):** Follow the upstream docs (`npm init @motion-canvas@latest`, or the Vite template).
+
+**Fit for this hub:** Motion explainers written as TypeScript. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [anthropics/skills](https://github.com/anthropics/skills) *(link-only)*
+
+**License:** README says many skills are Apache-2.0, including `docx`, `pdf`, `pptx`, and `xlsx`. GitHub does not mark an SPDX id (2026-12-24). **~212k ★.**
+
+**What it is:** Anthropic's public **Agent Skills** catalog. Skills include `frontend-design`, `skill-creator`, `mcp-builder`, `webapp-testing`, `canvas-design`, `brand-guidelines`, `theme-factory`, `web-artifacts-builder`, `claude-api`, and the document skills `docx`, `pdf`, `pptx`, `xlsx`. The repo also holds the skill spec and a template.
+
+**Vendored in this hub:** **No** (link-only). The official pack is large and moves. The `frontend-design` skill already in this hub came from [mitsuhiko/agent-stuff](#mitsuhikoagent-stuff), not from this repo. [impeccable](#pbakausimpeccable) started from Anthropic's `frontend-design`.
+
+**Install (upstream):** Copy a folder from `skills/` into the agent's skills directory, or follow the upstream README.
+
+**Fit for this hub:** The official skill reference beside the packs we vendor. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog) and [developers](../../docs/paths/developers.md).
+
+---
+
+## [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) *(link-only)*
+
+**License:** MIT + Commons Clause (`LICENSE.md`). **~55k ★** (2026-12-24). You may use the components in an app or site. You may not sell, sublicense, or redistribute the components themselves.
+
+**What it is:** A large library of animated, interactive React and Next.js components, written for people and for coding agents.
+
+**Vendored in this hub:** **No** (link-only). Commons Clause blocks redistributing the components as a bundle. Use upstream.
+
+**Install (upstream):** Follow the README (`npx` or copy a component). Do not vendor the library into this hub.
+
+**Fit for this hub:** Animated UI building blocks beside [emilkowalski](#emilkowalskiskills) motion skills. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [theatre-js/theatre](https://github.com/theatre-js/theatre) *(link-only)*
+
+**License:** Apache-2.0. **~13.4k ★** (2026-12-24).
+
+**What it is:** A motion-design editor for the web: keyframe animation with a visual studio, then playback from code (`@theatre/core`, `@theatre/studio`).
+
+**Vendored in this hub:** **No** (link-only). It is an editor and runtime, not an Agent Skill. Pairs with [motion-canvas](#motion-canvasmotion-canvas) and [remotion-dev/skills](#remotion-devskills).
+
+**Install (upstream):** `npm install @theatre/core @theatre/studio`.
+
+**Fit for this hub:** Timeline motion for web scenes. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [paper-design/shaders](https://github.com/paper-design/shaders) *(link-only)*
+
+**License:** Apache-2.0. **~4.3k ★** (2026-12-24).
+
+**What it is:** Zero-dependency canvas shaders, installable from npm or designed in Paper. The maintained shader library behind the liquid-metal logo demo in the same org.
+
+**Vendored in this hub:** **No** (link-only). A rendering library, not a skill. One pointer is enough; the liquid-glass clones in the same post are the same effect.
+
+**Install (upstream):** Follow the README (npm package or Paper).
+
+**Fit for this hub:** Shader backgrounds and logo motion. Listed in [nice-projects § Design, motion & agent video](../../nice-projects/README.md#design-motion--agent-video-link-only) and [designers](../../docs/paths/designers.md).
+
+---
+
+## [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) *(link-only)*
+
+**License:** MIT. **~286 ★** (2026-12-28). Site: [data-to-viz.com/ai-skills.html](https://www.data-to-viz.com/ai-skills.html). Author: Yan Holtz.
+
+**What it is:** **6** Agent Skills for charts. `d3` (D3 inside React), `ggplot2`, and `matplotlib` (with Seaborn) for publication-ready plotting code. `new-dataviz-project` scaffolds a React, TypeScript, D3, shadcn, and Tailwind project. `roast-my-chart` reviews a finished chart against **61** Data to Viz caveats and returns a prioritized fix list. `inspiration` finds 3–5 published charts to borrow from before drawing.
+
+**Vendored in this hub:** **No** (link-only). Adoption is modest next to the design packs already here. The hub already has diagram skills ([diagram-design](#cathrynlaverydiagram-design), [archify](#tt-a1iarchify)) and a breadth-first chart menu in [visual-content](../skills/visual-content/). This pack is the chart-critique and plotting-craft layer those do not cover.
+
+**Install (upstream):**
+
+```bash
+npx skills add holtzy/dataviz-skills
+```
+
+Or copy a skill folder into `.cursor/skills/`, `~/.claude/skills/`, or `~/.agents/skills/`.
+
+**Fit for this hub:** Designers and developers who need a chart reviewed or written, not a system map. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [designers](../../docs/paths/designers.md), and [developers](../../docs/paths/developers.md).
 
 ---
 

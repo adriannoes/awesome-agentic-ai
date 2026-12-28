@@ -17,6 +17,7 @@ Curated third-party indexes that complement this hub. For repos we star, fork, o
 - [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) — MIT agent design skills for landing pages (also [Design & product](#design--product) and [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Apache-2.0 EGM plugin for spec design + fresh-subagent review (Claude Code / Codex / Antigravity; also [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 
+- [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) — MIT sourced consulting decks (PowerPoint + Excel receipts; not affiliated with McKinsey; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — MIT Claude Code plugin for technical SEO, structured data, and content checks ([upstream catalogue](../cursor-claude-codex/references/upstream-repos-catalog.md#akii-technologies-ltdakii-seo-ai-search-optimizer-link-only)).
 - [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) — Apache-2.0 virtual executive team (approvals, MCP; also in [nice-projects](../nice-projects/README.md#agent-platforms))
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) — MIT skill that strips AI provenance marks from content you own (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
@@ -33,7 +34,13 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 - [hyperframes](https://github.com/heygen-com/hyperframes) — HTML → MP4 for agents
 - [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) — AGPL-3.0 full agentic video studio (12 pipelines, Backlot storyboard; [nice-projects](../nice-projects/README.md#design-motion--agent-video-link-only))
 - [penpot](https://github.com/penpot/penpot) — open design tool + MCP
-- [remotion](https://github.com/remotion-dev/remotion) — React video framework (agent promo workflows: prefer video-shotcraft / hyperframes)
+- [remotion](https://github.com/remotion-dev/remotion) — React video framework (agent promo workflows: prefer [remotion-dev/skills](https://github.com/remotion-dev/skills), video-shotcraft / hyperframes)
+- [remotion-dev/skills](https://github.com/remotion-dev/skills) — official Remotion Agent Skills (14 skills)
+- [ManimCommunity/manim](https://github.com/ManimCommunity/manim) — MIT math and explainer animations
+- [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) — MIT code-driven motion graphics
+- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) — animated React components (MIT + Commons Clause; link-only)
+- [theatre-js/theatre](https://github.com/theatre-js/theatre) — Apache-2.0 web motion editor
+- [paper-design/shaders](https://github.com/paper-design/shaders) — Apache-2.0 canvas shaders
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — code-only film styles for Claude Code
 - [guilhermealvestech/carrossel-skill](https://github.com/guilhermealvestech/carrossel-skill) — MIT `/carrossel` on-brand social carousels (Claude Code/Codex; [nice-projects § Agent skills](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 
@@ -65,7 +72,10 @@ Indexed in [nice-projects § Design, motion & agent video](../nice-projects/READ
 
 - [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) — MIT agent design skills (landing pages today; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — Apache-2.0 Stitch MCP skills (generate UI, extract `DESIGN.md`; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [anthropics/skills](https://github.com/anthropics/skills) — official Agent Skills catalog (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) — MIT chart skills: D3, ggplot2, Matplotlib, and chart critique (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [jakubkrehel/skills](https://github.com/jakubkrehel/skills) — MIT interface-craft skills (type, color, motion, review; also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) — MIT review/fix skill for AI-looking mobile and web UI (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) — MIT Next.js template that rebuilds a URL as an app (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
 - [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) — Design tools and plugins
 - [awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners) — Beginner-friendly open-source projects
