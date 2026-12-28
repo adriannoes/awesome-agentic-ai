@@ -8,9 +8,32 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
-- **Docs:** shorter navigation on the root README, `AGENTS.md`, prompt snapshots, and the Cursor / Claude / Codex folder. Removed the stale `cursor-and-claude` rename note. Human names replace path slugs on the docs index, learning, and reports pages.
-- **Catalog (link-only):** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) (Apache-2.0 offline agent tests from recorded traces) — [nice-projects](nice-projects/README.md#agent-infrastructure--control-plane); counts **132** nice-projects ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
-- **Catalog (link-only):** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0 Stitch MCP skills), [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (MIT interface craft), [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT 3D scroll landings), [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (MIT Next.js site-rebuild template) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [designers](docs/paths/designers.md) / [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md); counts **131** nice-projects · **82** upstream catalog ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
+## [1.7.0] - 2026-12-28
+
+Vendored Unslop UI review skill, link-only design and motion catalog batch, shorter hub navigation, and the Stitch and agentest entries that landed after v1.6.2.
+
+### Highlights
+
+- **412** agent skills · **110** papers (11 themes) · **201** notebooks · **9** textbooks
+- **142** curated GitHub projects · **92** upstream repos (catalog) · **5,380** OpenClaw skills · **18** industry reports
+- Vendored: [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- Link-only: hire-your-mck, remotion-dev/skills, Manim, Motion Canvas, anthropics/skills, react-bits, Theatre.js, Paper Shaders, dataviz-skills
+- Also since v1.6.2: Stitch design batch ([#38](https://github.com/adriannoes/awesome-agentic-ai/pull/38)), agentest ([#44](https://github.com/adriannoes/awesome-agentic-ai/pull/44))
+
+### Added
+
+- **Skills:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) vendored at [unslop-anything](cursor-claude-codex/skills/unslop-anything/) @ `645fc98` (skill + detector; CLI and research study omitted)
+- **Catalog (link-only):** [brianlee0113/hire-your-mck](https://github.com/brianlee0113/hire-your-mck) (MIT sourced consulting decks; not affiliated with McKinsey) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md#brianlee0113hire-your-mck), [product-managers](docs/paths/product-managers.md) / [developers](docs/paths/developers.md), [ecosystem](docs/ecosystem.md)
+- **Catalog (link-only):** [remotion-dev/skills](https://github.com/remotion-dev/skills) (official Remotion agent skills, no SPDX file), [ManimCommunity/manim](https://github.com/ManimCommunity/manim) (MIT math animations), [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) (MIT code motion graphics) — [nice-projects](nice-projects/README.md#design-motion--agent-video-link-only), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [designers](docs/paths/designers.md), [ecosystem](docs/ecosystem.md)
+- **Catalog (link-only):** [anthropics/skills](https://github.com/anthropics/skills) (official Agent Skills; README Apache-2.0), [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) (animated components; MIT + Commons Clause, not vendored), [theatre-js/theatre](https://github.com/theatre-js/theatre) (Apache-2.0 motion editor), [paper-design/shaders](https://github.com/paper-design/shaders) (Apache-2.0 canvas shaders) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [designers](docs/paths/designers.md) / [developers](docs/paths/developers.md), [ecosystem](docs/ecosystem.md)
+- **Catalog (link-only):** [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) (MIT, 6 chart skills: D3, ggplot2, Matplotlib, chart critique) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md#holtzydataviz-skills), [designers](docs/paths/designers.md) / [developers](docs/paths/developers.md), [ecosystem](docs/ecosystem.md)
+- **Catalog (link-only):** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) (Apache-2.0 offline agent tests from recorded traces) — [nice-projects](nice-projects/README.md#agent-infrastructure--control-plane) ([#44](https://github.com/adriannoes/awesome-agentic-ai/pull/44))
+- **Catalog (link-only):** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) (Apache-2.0 Stitch MCP skills), [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (MIT interface craft), [oso95/scroll-world](https://github.com/oso95/scroll-world) (MIT 3D scroll landings), [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (MIT Next.js site-rebuild template) — [nice-projects](nice-projects/README.md), [upstream-repos-catalog.md](cursor-claude-codex/references/upstream-repos-catalog.md), [designers](docs/paths/designers.md) / [developers](docs/paths/developers.md) / [product-managers](docs/paths/product-managers.md), [ecosystem](docs/ecosystem.md) ([#38](https://github.com/adriannoes/awesome-agentic-ai/pull/38))
+
+### Changed
+
+- Hub counts: **411** → **412** agent skills; curated GitHub projects **127** → **142**; upstream catalog **78** → **92**; Credits rows **42** → **43** ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
+- Shorter navigation on the root README, `AGENTS.md`, prompt snapshots, and the Cursor / Claude / Codex folder. Removed the stale `cursor-and-claude` rename note. Human names replace path slugs on the docs index, learning, and reports pages.
 
 ## [1.6.2] - 2026-12-06
 
