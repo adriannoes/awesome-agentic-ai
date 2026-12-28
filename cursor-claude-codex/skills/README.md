@@ -55,6 +55,7 @@ Skills in this folder are designed to work for **both Cursor and Claude Code**. 
 | `frontend-slides` | Zero-dependency 16:9 HTML presentations (from scratch or PPT) | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) (MIT) |
 | `ppt-master` | Native editable PPTX from documents — SVG pipeline, templates, edit-native fill, beautify | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) (MIT) |
 | `impeccable` | Frontend craft commands + 59 anti-pattern rules; sparse skill copy (full CLI via `npx impeccable install`) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0) |
+| `unslop-anything` | Review or fix AI-looking UI on mobile and web; 57-rule code detector | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (MIT) |
 | `humanizer` | Rewrite AI-sounding prose (Wikipedia AI-writing patterns) without changing claims | [blader/humanizer](https://github.com/blader/humanizer) (MIT) |
 | `i-have-adhd` | Output-contract skill: lead with the next action, number steps, restates state | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT) |
 | `web-design-guidelines` | Audit UI against Vercel Web Interface Guidelines (summary; fetches live rules) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (MIT) |
@@ -123,10 +124,11 @@ Subfolders that group multiple related skills from a single upstream source. Eac
 | [ppt-master/](./ppt-master/) | 1 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) (MIT, ~60k ★) | Native editable PPTX from PDFs/DOCX/text; template + edit-native routes. Complements [frontend-slides/](./frontend-slides/) (HTML). |
 | [every-hiring-automations-kit/](./every-hiring-automations-kit/) | 4 | [EveryInc/every-hiring-automations-kit-public](https://github.com/EveryInc/every-hiring-automations-kit-public) (no SPDX license) | Codex hiring kit: screening scorecards, comms safeguards, phone-screen prep + blueprints (Slack/Gmail/Calendar/Notion). |
 | [impeccable/](./impeccable/) | 1 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0, ~63k ★) | Frontend craft commands + anti-pattern detector (sparse copy). |
+| [unslop-anything/](./unslop-anything/) | 1 | [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (MIT, ~4.2k ★) | Review/fix AI-looking mobile and web UI. Detector included. pstack `unslop` is prose. |
 | [humanizer/](./humanizer/) | 1 | [blader/humanizer](https://github.com/blader/humanizer) (MIT, ~38k ★) | AI-tell prose rewrite (Wikipedia patterns). Complements [plain-writing/](./plain-writing/). |
 | [i-have-adhd/](./i-have-adhd/) | 1 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT, ~25k ★) | ADHD-friendly output contract (lead with the next action). |
 
-**Total:** 40 top-level skills + 371 in category folders = **411** `SKILL.md` packages. For Jeremy's other **18 categories** (devops, security, frontend/backend, ML, data, AWS/GCP, APIs, docs, enterprise), see the upstream repo.
+**Total:** 41 top-level skills + 371 in category folders = **412** `SKILL.md` packages. For Jeremy's other **18 categories** (devops, security, frontend/backend, ML, data, AWS/GCP, APIs, docs, enterprise), see the upstream repo.
 
 ## Attribution & licenses
 
