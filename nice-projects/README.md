@@ -167,6 +167,7 @@ Always-on **Grok Bot** teammates (xAI + Cursor, beta 2026-08-11): each bot share
 ### Agent Platforms
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 - **[ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive)** — Apache-2.0 virtual executive (~5.9k ★): one voice, nine specialists, approval gates, MCP server, FastAPI + Next.js. Link-only (full app). Site: [openexecutive.ai](https://openexecutive.ai). Catalog: [upstream-repos-catalog.md](../cursor-claude-codex/references/upstream-repos-catalog.md#foreactlabsopenexecutive).
+- **[alookai/alook](https://github.com/alookai/alook)** — Apache-2.0 open-source multiplayer AI team chat (`alook.ai`) for teams, clients & local agents (Claude Code, Codex, OpenCode) with zero per-seat fees.
 
 ### Research workspaces
 
