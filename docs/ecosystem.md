@@ -21,6 +21,7 @@ Curated third-party indexes that complement this hub. For repos we star, fork, o
 - [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — MIT Claude Code plugin for technical SEO, structured data, and content checks ([upstream catalogue](../cursor-claude-codex/references/upstream-repos-catalog.md#akii-technologies-ltdakii-seo-ai-search-optimizer-link-only)).
 - [ForeactLabs/OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) — Apache-2.0 virtual executive team (approvals, MCP; also in [nice-projects](../nice-projects/README.md#agent-platforms))
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) — MIT skill that strips AI provenance marks from content you own (also in [nice-projects](../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog))
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) — Local memory with source quotes and version history for coding agents.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) — AGPL-3.0 self-hosted Bitwarden-compatible server (also in [nice-projects](../nice-projects/README.md#development--productivity))
 
 ## Design, motion & agent video

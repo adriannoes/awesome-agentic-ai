@@ -8,6 +8,8 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+- Added [QuoteMem](https://github.com/QuoteMem/QuoteMem) to [projects to watch](nice-projects/README.md) and the [upstream catalog](cursor-claude-codex/references/upstream-repos-catalog.md#quotememquotemem).
+
 ## [1.7.0] - 2026-12-28
 
 Vendored Unslop UI review skill, link-only design and motion catalog batch, shorter hub navigation, and the Stitch and agentest entries that landed after v1.6.2.

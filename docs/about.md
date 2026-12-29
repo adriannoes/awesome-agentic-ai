@@ -18,7 +18,7 @@ This isn't just another collection of AI tools. We focus on:
 - **Product thinking** — technical concepts connected to business outcomes
 - **Reproducible results** — tested and documented vendored content with upstream attribution
 
-**Scale (see [stats.md](stats.md)):** **412** agent skills · **110** papers · **201** notebooks · **142** curated GitHub projects (link-only discovery) · **92** upstream repos in the [catalog](../cursor-claude-codex/references/upstream-repos-catalog.md).
+**Scale (see [stats.md](stats.md)):** **412** agent skills · **110** papers · **201** notebooks · **143** curated GitHub projects (link-only discovery) · **93** upstream repos in the [catalog](../cursor-claude-codex/references/upstream-repos-catalog.md).
 
 ## Maintainer
 
