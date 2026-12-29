@@ -99,6 +99,7 @@ Curated notes on external repos that complement **Cursor**, **Claude Code**, and
 | Theatre.js (motion editor) | ❌ link only | [theatre-js/theatre](https://github.com/theatre-js/theatre) |
 | Paper Shaders (canvas shaders) | ❌ link only | [paper-design/shaders](https://github.com/paper-design/shaders) |
 | Dataviz skills (charts) | ❌ link only | [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) |
+| QuoteMem (agent memory) | ❌ link only | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) |
 
 ---
 
@@ -1570,6 +1571,16 @@ npx skills add holtzy/dataviz-skills
 Or copy a skill folder into `.cursor/skills/`, `~/.claude/skills/`, or `~/.agents/skills/`.
 
 **Fit for this hub:** Designers and developers who need a chart reviewed or written, not a system map. Listed in [nice-projects](../../nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog), [designers](../../docs/paths/designers.md), and [developers](../../docs/paths/developers.md).
+
+---
+
+## [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem)
+
+**What it does:** A local memory service for coding agents. A developer can trace a recalled decision to the original conversation and see how it changed.
+
+**Install upstream:** With Node.js 20.3+ and uv on your PATH, run `npm install -g quotemem` and `quotemem setup`, then follow the [agent guide](https://github.com/QuoteMem/QuoteMem/blob/main/docs/agents.md). The service needs a chat model API key. Relevant text goes to the configured provider.
+
+**Fit for this hub:** Project rules tell Claude Code, Codex and Cursor how to work. QuoteMem lets them look up the conversation behind a decision. MIT, link only.
 
 ---
 

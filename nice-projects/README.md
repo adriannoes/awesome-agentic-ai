@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **142** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **143** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -180,6 +180,7 @@ Always-on **Grok Bot** teammates (xAI + Cursor, beta 2026-08-11): each bot share
 ### Agent infrastructure / control plane
 - **[rust-norion](https://github.com/yanghao1143/rust-norion)** — Rust control-layer prototype for agentic systems: runtime boundaries, memory/replay governance, writer gates, audit traces, and rollback. ⚠️ Early research prototype (GPL-3.0); not a Cursor/Claude/Codex skill; advanced runbooks may require local or SSH setup.
 - **[agentest](https://github.com/srpadmanabhuni/agentest)** — Apache-2.0 pytest plugin (~136 ★): offline, deterministic tests for AI agents from recorded traces, no LLM judge. Catches unearned "Done" claims, unauthorized tool calls, prompt injection, and PII leaks. Install via `pip install agentest-ai`.
+- **[QuoteMem](https://github.com/QuoteMem/QuoteMem)** — Recall earlier decisions across coding sessions and check each memory against its source quote. [Setup and requirements](../cursor-claude-codex/references/upstream-repos-catalog.md#quotememquotemem).
 
 ## No-code 🎨
 
