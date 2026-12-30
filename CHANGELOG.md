@@ -8,6 +8,7 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+- **Catalog (link-only):** [apenugon/chronovm](https://github.com/apenugon/chronovm) (KVM microVM + Tier-0 Wasm agent swarm sandboxes, hosted MCP & `chronovm-swarm` skill) — [nice-projects](nice-projects/README.md#agent-infrastructure--control-plane); counts **143** nice-projects ([stats](docs/stats.md), [README](README.md), [AGENTS.md](AGENTS.md))
 ## [1.7.0] - 2026-12-28
 
 Vendored Unslop UI review skill, link-only design and motion catalog batch, shorter hub navigation, and the Stitch and agentest entries that landed after v1.6.2.

@@ -15,7 +15,7 @@
 
 > The most complete collection of battle-tested AI-assisted development resources — for Product Managers, Designers, and Developers who want to ship real products with AI.
 
-**What's inside:** **412** agent skills · **110** papers · **201** notebooks · **9** textbooks · **142** curated GitHub projects · **5,380** OpenClaw skills — [full stats](docs/stats.md) · [changelog](CHANGELOG.md)
+**What's inside:** **412** agent skills · **110** papers · **201** notebooks · **9** textbooks · **143** curated GitHub projects · **5,380** OpenClaw skills — [full stats](docs/stats.md) · [changelog](CHANGELOG.md)
 
 Whether you're a PM who wants to prototype faster, a Designer who wants to understand the code your AI is generating, or a Developer looking for the sharpest rules to ship with — this repo is built to be copied, forked, and used the same day.
 

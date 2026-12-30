@@ -1,6 +1,6 @@
 # Nice projects to follow & fork 🚀
 
-A curated collection of **142** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
+A curated collection of **143** interesting open-source projects worth exploring, forking, and contributing to. This list is based on projects I've starred on GitHub and upstream sources vendored in this hub.
 
 ## Tools 🛠️
 
@@ -178,6 +178,7 @@ Always-on **Grok Bot** teammates (xAI + Cursor, beta 2026-08-11): each bot share
 - **[clawdis](https://github.com/steipete/clawdis)** - Your own personal AI assistant. Talk via WhatsApp, Telegram or Web.
 
 ### Agent infrastructure / control plane
+- **[chronovm](https://github.com/apenugon/chronovm)** — Bare-metal AMD Zen 5 KVM microVM and Tier-0 WebAssembly sandboxes for parallel coding agent swarms: sub-10 ms Merkle CoW snapshot fork/restore, live scaling up to 32 vCPU / 64 GiB, 3-way merge, hosted Streamable HTTP MCP (`https://chronovm.com/mcp`), `chronovm-swarm` Claude/Cursor/Codex skill, and open-proof benchmarks (open SDKs/cookbooks + hosted service with $5 free starter credits).
 - **[rust-norion](https://github.com/yanghao1143/rust-norion)** — Rust control-layer prototype for agentic systems: runtime boundaries, memory/replay governance, writer gates, audit traces, and rollback. ⚠️ Early research prototype (GPL-3.0); not a Cursor/Claude/Codex skill; advanced runbooks may require local or SSH setup.
 - **[agentest](https://github.com/srpadmanabhuni/agentest)** — Apache-2.0 pytest plugin (~136 ★): offline, deterministic tests for AI agents from recorded traces, no LLM judge. Catches unearned "Done" claims, unauthorized tool calls, prompt injection, and PII leaks. Install via `pip install agentest-ai`.
 
