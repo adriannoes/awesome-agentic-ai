@@ -8,6 +8,8 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+- **Catalog (link-only):** [whereisdw/claude-code-breaking-changes](https://github.com/whereisdw/claude-code-breaking-changes) (MIT Claude Code breaking-changes table and plugin skill) — [nice-projects](nice-projects/README.md#agent-skills-ui-specs--claude-ecosystem-hub-catalog); counts **143** nice-projects ([stats](docs/stats.md), [README](README.md), [about](docs/about.md))
+
 ## [1.7.0] - 2026-12-28
 
 Vendored Unslop UI review skill, link-only design and motion catalog batch, shorter hub navigation, and the Stitch and agentest entries that landed after v1.6.2.
