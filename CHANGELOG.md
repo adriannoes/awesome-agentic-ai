@@ -8,6 +8,10 @@ adapted for a knowledge hub (content batches, not library APIs).
 
 ## [Unreleased]
 
+### Added
+
+- Added Hospitality Lighting Spec to [projects to watch](nice-projects/README.md) as a worked example of testing fixture counts with an offline calculator.
+
 ## [1.7.0] - 2026-12-28
 
 Vendored Unslop UI review skill, link-only design and motion catalog batch, shorter hub navigation, and the Stitch and agentest entries that landed after v1.6.2.
